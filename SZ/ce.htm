@@ -1,0 +1,54 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<title></title>
+<meta name="GENERATOR" content="Microsoft Visual Studio .NET 7.1">
+<meta name=ProgId content=VisualStudio.HTML>
+<meta name=Originator content="Microsoft Visual Studio .NET 7.1">
+</head>
+<body style="background-color:gray">
+<script language=javascript>
+<!--
+function kd(div)
+{
+	
+	if(div.children.length==0) //user input
+	switch(event.keyCode)
+	{
+		case 13: alert(div.innerText); event.cancelBubble=true;event.returnValue=false; break;
+	}
+	else
+	switch(event.keyCode)
+	{
+		case 37:
+		case 39:
+		case 8:
+		case 46: break; 
+		default: event.cancelBubble=true;event.returnValue=false; break;//блокируем
+	}
+}
+//-->
+</script>
+
+<!--onselectstart= "event.cancelBubble=true;event.returnValue=false;"-->
+<div 
+ contenteditable="true"
+ style="font-family:verdana;font-size:9pt;background-color:white;padding:3px"
+ onkeydown="kd(this); "
+ onpaste = "event.cancelBubble=true;event.returnValue=false;"
+ ondragenter = "event.cancelBubble=true;event.returnValue=false;"
+  >
+
+
+<a contenteditable="false" href="javascript:alert('506');" style="margin-left:2px;margin-right:2px"
+ondragstart = "event.cancelBubble=true;event.returnValue=false;"
+onresizestart= "event.cancelBubble=true;event.returnValue=false;"
+>
+<span style="color:gray;" contenteditable="false">(506)</span>
+Атэк-Уфа 
+</a>
+
+</div>
+
+</body>
+</html>

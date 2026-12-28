@@ -1,0 +1,430 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 1.3
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">1.3</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1">this is my long string</data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        [base64 mime encoded serialized .NET Framework object]
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        [base64 mime encoded string representing a byte array form of the .NET Framework object]
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used forserialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="PaymentSZList_DocumentSigned_en">
+		<value>document signed / not is signed:</value>
+	</data>
+	<data name="PaymentSZList_ByDocCode_ru">
+		<value>По коду документа:</value>
+	</data>
+	<data name="PaymentSZList_RowsOnPage_en">
+		<value>Rows on page</value>
+	</data>
+	<data name="PaymentSZList_Search_en">
+		<value>Search</value>
+	</data>
+	<data name="PaymentSZList_Appendix_ru">
+		<value>Документы&lt;BR&gt;основания:</value>
+	</data>
+	<data name="PaymentSZList_ApplyFilter_ru">
+		<value>Применить фильтр</value>
+	</data>
+	<data name="PaymentSZList_Communications_ru">
+		<value>&amp;nbsp;Связи</value>
+	</data>
+	<data name="PaymentSZList_DisplayOrder_en">
+		<value>The order of display of columns in the table:</value>
+	</data>
+	<data name="PaymentSZList_Number_en">
+		<value>Number:</value>
+	</data>
+	<data name="PaymentSZList_DocumentSignedByMe_en">
+		<value>document is signed by my signature / not signed:</value>
+	</data>
+	<data name="PaymentSZList_Persons_ru">
+		<value>&amp;nbsp;Лица</value>
+	</data>
+	<data name="PaymentSZList_Addition_ru">
+		<value>&amp;nbsp;Дополнительно</value>
+	</data>
+	<data name="PaymentSZList_DocumentNotSignedByEmployee_en">
+		<value>document is not signed by the employee:</value>
+	</data>
+	<data name="PaymentSZList_ForChangeAboutFollowing_en">
+		<value>For change about following execute displacement necessary columns keeping the left button of the mouse</value>
+	</data>
+	<data name="PaymentSZList_ConditionsOfDelivery_en">
+		<value>&amp;nbsp;Conditions of delivery</value>
+	</data>
+	<data name="PaymentSZList_Payment_en">
+		<value>&amp;nbsp;Payment</value>
+	</data>
+	<data name="PaymentSZList_passport_ru">
+		<value>Паспорт сделки:</value>
+	</data>
+	<data name="PaymentSZList_Filter_en">
+		<value>&amp;nbsp;The filter</value>
+	</data>
+	<data name="PaymentSZList_Appendix_en">
+		<value>Documents of the basis:</value>
+	</data>
+	<data name="PaymentSZList_SumOfPayment_ru">
+		<value>Сумма платежа:</value>
+	</data>
+	<data name="PaymentSZList_Operations_ru">
+		<value>Операции</value>
+	</data>
+	<data name="PaymentSZList_Operations_en">
+		<value>Operations</value>
+	</data>
+	<data name="PaymentSZList_ItsMoreOrEqually_ru">
+		<value>больше или равно</value>
+	</data>
+	<data name="PaymentSZList_ClearFilter_ru">
+		<value>Очистить фильтр</value>
+	</data>
+	<data name="PaymentSZList_Resources_ru">
+		<value>&amp;nbsp;Ресурсы</value>
+	</data>
+	<data name="PaymentSZList_Payment_ru">
+		<value>&amp;nbsp;Платеж</value>
+	</data>
+	<data name="PaymentSZList_ShipmentAdvancePayment_ru">
+		<value>Отгрузка по предоплате:</value>
+	</data>
+	<data name="PaymentSZList_Seller_ru">
+		<value>Плательщик:</value>
+	</data>
+	<data name="PaymentSZList_WarehouseAddressee_ru">
+		<value>Склад получателя:</value>
+	</data>
+	<data name="PaymentSZList_ApplicationForPurchase_en">
+		<value>The application for purchase:</value>
+	</data>
+	<data name="PaymentSZList_Quantity_en">
+		<value>Количество:</value>
+	</data>
+	<data name="PaymentSZList_Persons_en">
+		<value>&amp;nbsp;Persons</value>
+	</data>
+	<data name="PaymentSZList_DocumentNotSignedByEmployee_ru">
+		<value>документ не подписан сотрудником:</value>
+	</data>
+	<data name="PaymentSZList_Filter_ru">
+		<value>&amp;nbsp;Фильтр</value>
+	</data>
+	<data name="PaymentSZList_ForChangeAboutFollowing_ru">
+		<value>Для изменения порядка следования выполните смещение нужных столбцов удерживая левую кнопку мыши</value>
+	</data>
+	<data name="PaymentSZList_ItsMoreOrEqually_en">
+		<value>more or equally</value>
+	</data>
+	<data name="PaymentSZList_Communications_en">
+		<value>&amp;nbsp;Communications</value>
+	</data>
+	<data name="PaymentSZList_ApplyFilter_en">
+		<value>Apply filter</value>
+	</data>
+	<data name="PaymentSZList_ConditionsOfDelivery_ru">
+		<value>&amp;nbsp;Условия поставки</value>
+	</data>
+	<data name="PaymentSZList_Type_ru">
+		<value>Тип:</value>
+	</data>
+	<data name="PaymentSZList_Number_ru">
+		<value>Номер:</value>
+	</data>
+	<data name="PaymentSZList_CurrencyOfPayment_en">
+		<value>Currency of payment:</value>
+	</data>
+	<data name="PaymentSZList_ToApply_ru">
+		<value>Применить</value>
+	</data>
+	<data name="PaymentSZList_Destination_ru">
+		<value>Пункт назначения:</value>
+	</data>
+	<data name="PaymentSZList_Contract_ru">
+		<value>Договор:</value>
+	</data>
+	<data name="PaymentSZList_Contract_en">
+		<value>The contract:</value>
+	</data>
+	<data name="PaymentSZList_DocumentExecuted_ru">
+		<value>документ выполнен/не выполнен:</value>
+	</data>
+	<data name="PaymentSZList_Seller_en">
+		<value>The payer:</value>
+	</data>
+	<data name="PaymentSZList_Addition_en">
+		<value>&amp;nbsp;In addition</value>
+	</data>
+	<data name="PaymentSZList_RowsOnPage_ru">
+		<value>Строк на странице</value>
+	</data>
+	<data name="PaymentSZList_DisplayOrder_ru">
+		<value>Порядок отображения колонок в таблице:</value>
+	</data>
+	<data name="PaymentSZList_Columns_ru">
+		<value>&amp;nbsp;Колонки</value>
+	</data>
+	<data name="PaymentSZList_SZPaymentFlag_ru">
+		<value>Неоплаченные (частично оплаченные) служебные записки</value>
+	</data>
+	<data name="PaymentSZList_SZPaymentFlag_en">
+		<value>Outstanding (in part paid) service records</value>
+	</data>
+	<data name="PaymentSZList_DocumentSigned_ru">
+		<value>документ подписан/не подписан:</value>
+	</data>
+	<data name="PaymentSZList_DocumentSignedByEmployee_en">
+		<value>document is signed by the employee:</value>
+	</data>
+	<data name="PaymentSZList_Resource_ru">
+		<value>Ресурс:</value>
+	</data>
+	<data name="PaymentSZList_Buyer_en">
+		<value>The addressee:</value>
+	</data>
+	<data name="PaymentSZList_SumOfPayment_en">
+		<value>The sum of payment:</value>
+	</data>
+	<data name="PaymentSZList_Columns_en">
+		<value>&amp;nbsp;Columns</value>
+	</data>
+	<data name="PaymentSZList_BasisOfDelivery_ru">
+		<value>Базис поставки:</value>
+	</data>
+	<data name="PaymentSZList_PlaceOfStorageSender_en">
+		<value>Place of storage of the sender:</value>
+	</data>
+	<data name="PaymentSZList_Destination_en">
+		<value>Destination:</value>
+	</data>
+	<data name="PaymentSZList_WarehouseAddressee_en">
+		<value>Warehouse of the addressee:</value>
+	</data>
+	<data name="PaymentSZList_AlsoItsLessThanOrEqual_en">
+		<value>also it is less than or equal</value>
+	</data>
+	<data name="PaymentSZList_ApplicationForPurchase_ru">
+		<value>Заявка на покупку:</value>
+	</data>
+	<data name="PaymentSZList_CargoAddressee_ru">
+		<value>Грузополучатель:</value>
+	</data>
+	<data name="PaymentSZList_Quantity_ru">
+		<value>Quantity:</value>
+	</data>
+	<data name="PaymentSZList_Search_ru">
+		<value>Искать</value>
+	</data>
+	<data name="PaymentSZList_PlaceOfStorageSender_ru">
+		<value>Место хранения отправителя:</value>
+	</data>
+	<data name="PaymentSZList_DocumentExecuted_en">
+		<value>document executed / not is executed:</value>
+	</data>
+	<data name="PaymentSZList_DocumentSignedByEmployee_ru">
+		<value>документ подписан сотрудником:</value>
+	</data>
+	<data name="PaymentSZList_DocumentSignedByMe_ru">
+		<value>документ подписан моей подписью/не подписан:</value>
+	</data>
+	<data name="PaymentSZList_ShipmentAdvancePayment_en">
+		<value>Shipment on an advance payment:</value>
+	</data>
+	<data name="PaymentSZList_passport_en">
+		<value>The passport of the bargain:</value>
+	</data>
+	<data name="PaymentSZList_BasisOfDelivery_en">
+		<value>Basis of delivery:</value>
+	</data>
+	<data name="PaymentSZList_AlsoItsLessThanOrEqual_ru">
+		<value>и меньше или равно</value>
+	</data>
+	<data name="PaymentSZList_Resource_en">
+		<value>Resource:</value>
+	</data>
+	<data name="PaymentSZList_ClearFilter_en">
+		<value>Clear filter</value>
+	</data>
+	<data name="PaymentSZList_Type_en">
+		<value>Type:</value>
+	</data>
+	<data name="PaymentSZList_Resources_en">
+		<value>&amp;nbsp;Resources</value>
+	</data>
+	<data name="PaymentSZList_ByDocCode_en">
+		<value>By document code:</value>
+	</data>
+	<data name="PaymentSZList_ToApply_en">
+		<value>Apply</value>
+	</data>
+	<data name="PaymentSZList_Buyer_ru">
+		<value>Получатель:</value>
+	</data>
+	<data name="PaymentSZList_CurrencyOfPayment_ru">
+		<value>Валюта платежа:</value>
+	</data>
+	<data name="PaymentSZList_CargoAddressee_en">
+		<value>The cargo - addressee:</value>
+	</data>
+	<data name="PaymentSZList_ArchiveOfDocuments_ru">
+		<value>Архив документов</value>
+	</data>
+	<data name="PaymentSZList_ArchiveOfDocuments_en">
+		<value>Archive of documents</value>
+	</data>
+	<data name="PaymentSZList_ServiceRecords_ru">
+		<value>Служебные записки</value>
+	</data>
+	<data name="PaymentSZList_ServiceRecords_en">
+		<value>Service records</value>
+	</data>
+	<data name="PaymentSZList_Purpose_en">
+		<value>Purpose of payment:</value>
+	</data>
+	<data name="PaymentSZList_Purpose_ru">
+		<value>Назначение платежа:</value>
+	</data>
+	<data name="PaymentSZList_BudgetLine_ru">
+		<value>Статьи бюджета</value>
+	</data>
+	<data name="PaymentSZList_BudgetLine_en">
+		<value>Clauses of the budget</value>
+	</data>
+	<data name="PaymentSZList_Addition_et"><value>&amp;nbsp;Lisaks</value></data>
+	<data name="PaymentSZList_AlsoItsLessThanOrEqual_et"><value>ning väiksem või võrdne</value></data>
+	<data name="PaymentSZList_Appendix_et"><value>Alusdokumendid:</value></data>
+	<data name="PaymentSZList_ApplicationForPurchase_et"><value>Ostuavaldus:</value></data>
+	<data name="PaymentSZList_ApplyFilter_et"><value>Rakenda filter</value></data>
+	<data name="PaymentSZList_ArchiveOfDocuments_et"><value>Dokumentide arhiiv</value></data>
+	<data name="PaymentSZList_BasisOfDelivery_et"><value>Tarnealus:</value></data>
+	<data name="PaymentSZList_BudgetLine_et"><value>Eelarve artiklid</value></data>
+	<data name="PaymentSZList_Buyer_et"><value>Saaja:</value></data>
+	<data name="PaymentSZList_ByDocCode_et"><value>Dokumendi koodi järgi:</value></data>
+	<data name="PaymentSZList_CargoAddressee_et"><value>Kaubasaaja:</value></data>
+	<data name="PaymentSZList_ClearFilter_et"><value>Puhasta filter</value></data>
+	<data name="PaymentSZList_Columns_et"><value>&amp;nbsp;Veerud</value></data>
+	<data name="PaymentSZList_Communications_et"><value>&amp;nbsp;Seosed</value></data>
+	<data name="PaymentSZList_ConditionsOfDelivery_et"><value>&amp;nbsp;Tarne tingimused</value></data>
+	<data name="PaymentSZList_Contract_et"><value>Leping:</value></data>
+	<data name="PaymentSZList_CurrencyOfPayment_et"><value>Maksevaluuta:</value></data>
+	<data name="PaymentSZList_Destination_et"><value>Sihtpunkt:</value></data>
+	<data name="PaymentSZList_DisplayOrder_et"><value>Veergude järjekord tabelis:</value></data>
+	<data name="PaymentSZList_DocumentExecuted_et"><value>dokument on täidetud/täitmata</value></data>
+	<data name="PaymentSZList_DocumentNotSignedByEmployee_et"><value>dokument ei ole töötaja poolt allkirjastatud:</value></data>
+	<data name="PaymentSZList_DocumentSigned_et"><value>dokument on allkirjastatud/allkirjastamata:</value></data>
+	<data name="PaymentSZList_DocumentSignedByEmployee_et"><value>dokument on töötaja poolt allkirjastatud:</value></data>
+	<data name="PaymentSZList_DocumentSignedByMe_et"><value>dokument on minu allkirjaga allkirjastatud/allkirjastamata:</value></data>
+	<data name="PaymentSZList_Filter_et"><value>&amp;nbsp;Filter</value></data>
+	<data name="PaymentSZList_ForChangeAboutFollowing_et"><value>Järjekorra muutmiseks nihutage vajalikud veerud, hoides hiire vasaku klahvi vajutatuna</value></data>
+	<data name="PaymentSZList_ItsMoreOrEqually_et"><value>suurem või võrdne</value></data>
+	<data name="PaymentSZList_Number_et"><value>Number:</value></data>
+	<data name="PaymentSZList_Operations_et"><value>Operatsioonid:</value></data>
+	<data name="PaymentSZList_passport_et"><value>Tehingu pass:</value></data>
+	<data name="PaymentSZList_Payment_et"><value>&amp;nbsp;Makse</value></data>
+	<data name="PaymentSZList_Persons_et"><value>&amp;nbsp;Isikud</value></data>
+	<data name="PaymentSZList_PlaceOfStorageSender_et"><value>Saatja säilituskoht:</value></data>
+	<data name="PaymentSZList_Purpose_et"><value>Makse otstarve:</value></data>
+	<data name="PaymentSZList_Quantity_et"><value>Kogus:</value></data>
+	<data name="PaymentSZList_Resource_et"><value>Ressurs:</value></data>
+	<data name="PaymentSZList_Resources_et"><value>&amp;nbsp;Ressursid</value></data>
+	<data name="PaymentSZList_RowsOnPage_et"><value>Ridu lehel</value></data>
+	<data name="PaymentSZList_Search_et"><value>Otsi</value></data>
+	<data name="PaymentSZList_Seller_et"><value>Maksja:</value></data>
+	<data name="PaymentSZList_ServiceRecords_et"><value>Teenistuskirjad</value></data>
+	<data name="PaymentSZList_ShipmentAdvancePayment_et"><value>Väljalaadimine ettemaksu järgi:</value></data>
+	<data name="PaymentSZList_SumOfPayment_et"><value>Makse summa:</value></data>
+	<data name="PaymentSZList_SZPaymentFlag_et"><value>Maksmata (osaliselt makstud) teenistuskirjad</value></data>
+	<data name="PaymentSZList_ToApply_et"><value>Rakenda</value></data>
+	<data name="PaymentSZList_Type_et"><value>Tüüp:</value></data>
+	<data name="PaymentSZList_WarehouseAddressee_et"><value>Saaja ladu:</value></data>
+
+</root>

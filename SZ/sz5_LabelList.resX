@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="sz5_PayerStatus_en" xml:space="preserve">
+    <value>Payer status</value>
+  </data>
+  <data name="sz5_PayerStatus_ru" xml:space="preserve">
+    <value>Статус налогоплательщика</value>
+  </data>
+  <data name="sz5_RegNumber_ru" xml:space="preserve">
+    <value>Регистр. Номер</value>
+  </data>
+  <data name="sz5_EssentialElementsBankName_en" xml:space="preserve">
+    <value>Bank name</value>
+  </data>
+  <data name="sz5_TheAddresseeKPP_ru" xml:space="preserve">
+    <value>КПП</value>
+  </data>
+  <data name="sz5_TAX_en" xml:space="preserve">
+    <value>Tax</value>
+  </data>
+  <data name="sz5_FillFromPreviousNote_ru" xml:space="preserve">
+    <value>заполнить из предыдущей записки</value>
+  </data>
+  <data name="sz5_EssentialElements_en" xml:space="preserve">
+    <value>Essential elements of the addressee</value>
+  </data>
+  <data name="sz5_CreatePaymentAssignment_ru" xml:space="preserve">
+    <value>создать платежное поручение</value>
+  </data>
+  <data name="sz5_FillFromPreviousNote_en" xml:space="preserve">
+    <value>fill from the previous note</value>
+  </data>
+  <data name="sz5_FillFromPreviousNoteTitle_en" xml:space="preserve">
+    <value>Fills in the addressee, its essential elements and registration numbers from the previous service record</value>
+  </data>
+  <data name="sz5_EssentialElementsKS_en" xml:space="preserve">
+    <value>k/s</value>
+  </data>
+  <data name="sz5_PF6_en" xml:space="preserve">
+    <value>P.f 6%</value>
+  </data>
+  <data name="sz5_PFstore_ru" xml:space="preserve">
+    <value>П.ф. накоп-ая часть</value>
+  </data>
+  <data name="sz5_EssentialElementsRS_ru" xml:space="preserve">
+    <value>р/с</value>
+  </data>
+  <data name="sz5_alrNecessarySpecifyPayer_en" xml:space="preserve">
+    <value>It is necessary to specify the payer all over again.</value>
+  </data>
+  <data name="sz5_TaxToIncomes_ru" xml:space="preserve">
+    <value>Налог на доходы</value>
+  </data>
+  <data name="sz5_FieldHelp_en" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="sz5_PFstore_en" xml:space="preserve">
+    <value>P.f a memory part</value>
+  </data>
+  <data name="sz5_alrDataUpload_ru" xml:space="preserve">
+    <value>Данные загружены .\n Проверьте правильность заполнения."</value>
+  </data>
+  <data name="sz5_TheAddresseeINN_ru" xml:space="preserve">
+    <value>ИНН</value>
+  </data>
+  <data name="sz5_CreatePaymentAssignment_en" xml:space="preserve">
+    <value>create the payment assignment</value>
+  </data>
+  <data name="sz5_EssentialElementsBIK_ru" xml:space="preserve">
+    <value>БИК</value>
+  </data>
+  <data name="sz5_KBK_en" xml:space="preserve">
+    <value>KBK</value>
+  </data>
+  <data name="sz5_FFOMS_ru" xml:space="preserve">
+    <value>ФФОМС</value>
+  </data>
+  <data name="sz5_PF6_ru" xml:space="preserve">
+    <value>П.ф 6%</value>
+  </data>
+  <data name="sz5_EssentialElementsBIK_en" xml:space="preserve">
+    <value>BIK</value>
+  </data>
+  <data name="sz5_EssentialElementsRS_en" xml:space="preserve">
+    <value>r/s</value>
+  </data>
+  <data name="sz5_Notes_ru" xml:space="preserve">
+    <value>Описание документа в архиве(описание совершаемой операции)</value>
+  </data>
+  <data name="sz5_SUM_en" xml:space="preserve">
+    <value>Sum</value>
+  </data>
+  <data name="sz5_Notes_en" xml:space="preserve">
+    <value>Description of the document in archive(the description of made operation)</value>
+  </data>
+  <data name="sz5_TheAddressee_ru" xml:space="preserve">
+    <value>Получатель</value>
+  </data>
+  <data name="sz5_FillFromPreviousNoteTitle_ru" xml:space="preserve">
+    <value>Заполняет получателя, его риквизиты и регистрационные номера из предыдущей служебной записки</value>
+  </data>
+  <data name="sz5_TheAddresseeOKATO_ru" xml:space="preserve">
+    <value>ОКАТО</value>
+  </data>
+  <data name="sz5_TheAddresseeOKTMO_ru" xml:space="preserve">
+    <value>ОКТМО</value>
+  </data>
+  <data name="sz5_EssentialElementsBankName_ru" xml:space="preserve">
+    <value>Наименование банка</value>
+  </data>
+  <data name="sz5_PaymentPeriod_en" xml:space="preserve">
+    <value>Period of payment of the tax </value>
+  </data>
+  <data name="sz5_SUM_ru" xml:space="preserve">
+    <value>Сумма</value>
+  </data>
+  <data name="sz5_TheAddresseeKPP_en" xml:space="preserve">
+    <value>KPP</value>
+  </data>
+  <data name="sz5_alrDocIsNotFound_en" xml:space="preserve">
+    <value>Previous the document of this payer it is not found.</value>
+  </data>
+  <data name="sz5_TheAddresseeName_ru" xml:space="preserve">
+    <value>Наименование</value>
+  </data>
+  <data name="sz5_ThePayer_en" xml:space="preserve">
+    <value>The payer</value>
+  </data>
+  <data name="sz5_TheAddressee_en" xml:space="preserve">
+    <value>The addressee</value>
+  </data>
+  <data name="sz5_TFOMS_en" xml:space="preserve">
+    <value>TFOMS</value>
+  </data>
+  <data name="sz5_PurposePayment_en" xml:space="preserve">
+    <value>Purpose of payment</value>
+  </data>
+  <data name="sz5_ThePayer_ru" xml:space="preserve">
+    <value>Плательщик</value>
+  </data>
+  <data name="sz5_FieldHelp_ru" xml:space="preserve">
+    <value>Справка по полю</value>
+  </data>
+  <data name="sz5_PFstr_en" xml:space="preserve">
+    <value>P.f an insurance part</value>
+  </data>
+  <data name="sz5_PurposePayment_ru" xml:space="preserve">
+    <value>Назначение платежа (для П/П)</value>
+  </data>
+  <data name="sz5_FFOMS_en" xml:space="preserve">
+    <value>FFOMS</value>
+  </data>
+  <data name="sz5_RegNumber_en" xml:space="preserve">
+    <value>Register. Number</value>
+  </data>
+  <data name="sz5_EssentialElementsKS_ru" xml:space="preserve">
+    <value>к/с</value>
+  </data>
+  <data name="sz5_FSS_en" xml:space="preserve">
+    <value>FSS</value>
+  </data>
+  <data name="sz5_FSS_ru" xml:space="preserve">
+    <value>ФСС</value>
+  </data>
+  <data name="sz5_TFOMS_ru" xml:space="preserve">
+    <value>ТФОМС</value>
+  </data>
+  <data name="sz5_alrDataUpload_en" xml:space="preserve">
+    <value>Data uploaded .\n Check up correctness of filling.</value>
+  </data>
+  <data name="sz5_DateOfPayment_en" xml:space="preserve">
+    <value>Date of payment</value>
+  </data>
+  <data name="sz5_KBK_ru" xml:space="preserve">
+    <value>КБК</value>
+  </data>
+  <data name="sz5_EssentialElements_ru" xml:space="preserve">
+    <value>Реквизиты получателя</value>
+  </data>
+  <data name="sz5_DateOfPayment_ru" xml:space="preserve">
+    <value>Дата оплаты</value>
+  </data>
+  <data name="sz5_TheAddresseeOKATO_en" xml:space="preserve">
+    <value>OKATO</value>
+  </data>
+  <data name="sz5_TheAddresseeOKTMO_en" xml:space="preserve">
+    <value>OKTMO</value>
+  </data>
+  <data name="sz5_TheAddresseeName_en" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="sz5_alrNecessarySpecifyPayer_ru" xml:space="preserve">
+    <value>Необходимо сначала указать плательщика.</value>
+  </data>
+  <data name="sz5_DistributionSum_ru" xml:space="preserve">
+    <value>Общая сумма</value>
+  </data>
+  <data name="sz5_alrDocIsNotFound_ru" xml:space="preserve">
+    <value>Предыдущей служебки этого плательщика не найдено.</value>
+  </data>
+  <data name="sz5_TaxToIncomes_en" xml:space="preserve">
+    <value>Tax to incomes</value>
+  </data>
+  <data name="sz5_DistributionSum_en" xml:space="preserve">
+    <value>Total sum</value>
+  </data>
+  <data name="sz5_PaymentPeriod_ru" xml:space="preserve">
+    <value>Период уплаты налога </value>
+  </data>
+  <data name="sz5_TAX_ru" xml:space="preserve">
+    <value>Налог</value>
+  </data>
+  <data name="sz5_PFstr_ru" xml:space="preserve">
+    <value>П.ф. страховая часть</value>
+  </data>
+  <data name="sz5_TheAddresseeINN_en" xml:space="preserve">
+    <value>INN</value>
+  </data>
+  <data name="sz5_alrDataUpload_et" xml:space="preserve">
+    <value>Andmed laetud.\nKontrollige täitmise õigsust.</value>
+  </data>
+  <data name="sz5_alrDocIsNotFound_et" xml:space="preserve">
+    <value>Selle maksja eelmine teenistuskiri ei ole leitud</value>
+  </data>
+  <data name="sz5_alrNecessarySpecifyPayer_et" xml:space="preserve">
+    <value>Tuleb esiteks määrata maksja</value>
+  </data>
+  <data name="sz5_CreatePaymentAssignment_et" xml:space="preserve">
+    <value>loo maksekorraldus</value>
+  </data>
+  <data name="sz5_DateOfPayment_et" xml:space="preserve">
+    <value>Maksekuupäev</value>
+  </data>
+  <data name="sz5_DistributionSum_et" xml:space="preserve">
+    <value>Kogusumma</value>
+  </data>
+  <data name="sz5_EssentialElements_et" xml:space="preserve">
+    <value>Saaja rekvisiidid</value>
+  </data>
+  <data name="sz5_EssentialElementsBankName_et" xml:space="preserve">
+    <value>Panga nimetus</value>
+  </data>
+  <data name="sz5_EssentialElementsBIK_et" xml:space="preserve">
+    <value>BIK</value>
+  </data>
+  <data name="sz5_EssentialElementsKS_et" xml:space="preserve">
+    <value>k/s</value>
+  </data>
+  <data name="sz5_EssentialElementsRS_et" xml:space="preserve">
+    <value>r/s</value>
+  </data>
+  <data name="sz5_FFOMS_et" xml:space="preserve">
+    <value>FFOMS</value>
+  </data>
+  <data name="sz5_FieldHelp_et" xml:space="preserve">
+    <value>Abi välja kohta</value>
+  </data>
+  <data name="sz5_FillFromPreviousNote_et" xml:space="preserve">
+    <value>заполнить из предыдущей записки</value>
+  </data>
+  <data name="sz5_FillFromPreviousNoteTitle_et" xml:space="preserve">
+    <value>Täidab saajat, selle rekvisiidid ja registreerimisnumbrid eelmisest teenistuskirjast</value>
+  </data>
+  <data name="sz5_FSS_et" xml:space="preserve">
+    <value>FSS</value>
+  </data>
+  <data name="sz5_KBK_et" xml:space="preserve">
+    <value>KBK</value>
+  </data>
+  <data name="sz5_Notes_et" xml:space="preserve">
+    <value>Arhiivdokumendi kirjeldus (teostatava operatsiooni kirjeldus)</value>
+  </data>
+  <data name="sz5_PayerStatus_et" xml:space="preserve">
+    <value>Maksumaksja staatus</value>
+  </data>
+  <data name="sz5_PaymentPeriod_et" xml:space="preserve">
+    <value>Maksude maksmisperiood</value>
+  </data>
+  <data name="sz5_PF6_et" xml:space="preserve">
+    <value>P.f 6%</value>
+  </data>
+  <data name="sz5_PFstore_et" xml:space="preserve">
+    <value>P.f. salvestatud osa</value>
+  </data>
+  <data name="sz5_PFstr_et" xml:space="preserve">
+    <value>P.f. kindlustusosa</value>
+  </data>
+  <data name="sz5_PurposePayment_et" xml:space="preserve">
+    <value>Makse otstarve</value>
+  </data>
+  <data name="sz5_RegNumber_et" xml:space="preserve">
+    <value>Registreerimisnumber</value>
+  </data>
+  <data name="sz5_SUM_et" xml:space="preserve">
+    <value>Summa</value>
+  </data>
+  <data name="sz5_TAX_et" xml:space="preserve">
+    <value>Maks</value>
+  </data>
+  <data name="sz5_TaxToIncomes_et" xml:space="preserve">
+    <value>Tulumaks</value>
+  </data>
+  <data name="sz5_TFOMS_et" xml:space="preserve">
+    <value>TFOMS</value>
+  </data>
+  <data name="sz5_TheAddressee_et" xml:space="preserve">
+    <value>Saaja</value>
+  </data>
+  <data name="sz5_TheAddresseeINN_et" xml:space="preserve">
+    <value>INN</value>
+  </data>
+  <data name="sz5_TheAddresseeKPP_et" xml:space="preserve">
+    <value>KPP</value>
+  </data>
+  <data name="sz5_TheAddresseeName_et" xml:space="preserve">
+    <value>Nimetus</value>
+  </data>
+  <data name="sz5_TheAddresseeOKATO_et" xml:space="preserve">
+    <value>ОКАТО</value>
+  </data>
+  <data name="sz5_TheAddresseeOKTMO_et" xml:space="preserve">
+    <value>OKTMO</value>
+  </data>
+  <data name="sz5_ThePayer_et" xml:space="preserve">
+    <value>Maksja</value>
+  </data>
+  <data name="sz5_OPSTiaj_en" xml:space="preserve">
+    <value>OPS (difficult working conditions for spetsotsenke)</value>
+  </data>
+  <data name="sz5_OPSTiaj_et" xml:space="preserve">
+    <value>OPS (raskeid töötingimusi spetsotsenke)</value>
+  </data>
+  <data name="sz5_OPSTiaj_ru" xml:space="preserve">
+    <value>ОПС (тяжелые условия труда по спецоценке)</value>
+  </data>
+  <data name="sz5_OPSVred_en" xml:space="preserve">
+    <value>OPS (harmful working conditions for spetsotsenke)</value>
+  </data>
+  <data name="sz5_OPSVred_et" xml:space="preserve">
+    <value>OPS (kahjulikud töötingimused spetsotsenke)</value>
+  </data>
+  <data name="sz5_OPSVred_ru" xml:space="preserve">
+    <value>ОПС (вредные условия труда по спецоценке)</value>
+  </data>
+  <data name="sz5_SumToIncome_en" xml:space="preserve">
+    <value>Sum of the issuance of</value>
+  </data>
+  <data name="sz5_SumToIncome_et" xml:space="preserve">
+    <value>Summa emiteerimise</value>
+  </data>
+  <data name="sz5_SumToIncome_ru" xml:space="preserve">
+    <value>Cумма к выдаче</value>
+  </data>
+  <data name="sz5_VNIM_en" xml:space="preserve">
+    <value>VNiM</value>
+  </data>
+  <data name="sz5_VNIM_et" xml:space="preserve">
+    <value>VNiM</value>
+  </data>
+  <data name="sz5_VNIM_ru" xml:space="preserve">
+    <value>ВНиМ</value>
+  </data>
+  <data name="sz5_OMS_en" xml:space="preserve">
+    <value>OMS</value>
+  </data>
+  <data name="sz5_OMS_et" xml:space="preserve">
+    <value>OMS</value>
+  </data>
+  <data name="sz5_OMS_ru" xml:space="preserve">
+    <value>ОМС</value>
+  </data>
+  <data name="sz5_OPSOsnov_en" xml:space="preserve">
+    <value>OPS (basic and reduced rate)</value>
+  </data>
+  <data name="sz5_OPSOsnov_et" xml:space="preserve">
+    <value>OPS (põhi- ja vähendatud)</value>
+  </data>
+  <data name="sz5_OPSOsnov_ru" xml:space="preserve">
+    <value>ОПС (основной и пониженный тариф)</value>
+  </data>
+  <data name="sz5_OrderCode_en" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="sz5_OrderCode_et" xml:space="preserve">
+    <value>Rakenduse</value>
+  </data>
+  <data name="sz5_OrderCode_ru" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+</root>

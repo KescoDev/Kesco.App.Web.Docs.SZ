@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="sz3_BeneficiaryIBAN_en" xml:space="preserve">
+    <value>Beneficiary account </value>
+  </data>
+  <data name="sz3_BeneficiaryIBAN_ru" xml:space="preserve">
+    <value>IBAN/Счет получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary account&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankAddress_en" xml:space="preserve">
+    <value>Intermediary bank's address</value>
+  </data>
+  <data name="sz3_Beneficiary_ru" xml:space="preserve">
+    <value>Получатель&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankAddress_ru" xml:space="preserve">
+    <value>Адрес банка получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's addresss&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankSwift_en" xml:space="preserve">
+    <value>Beneficiary Swift </value>
+  </data>
+  <data name="sz3_BeneficiaryBankAссount_en" xml:space="preserve">
+    <value>Beneficiary's bank aссount </value>
+  </data>
+  <data name="sz3_BeneficiaryDetails_en" xml:space="preserve">
+    <value>Beneficiary details </value>
+  </data>
+  <data name="sz3_PaymentPurpose_en" xml:space="preserve">
+    <value>Purpose of payment&lt;%RenderCalculateNaznacheniePlatezhaButton(Response.Output);%&gt;</value>
+  </data>
+  <data name="sz3_BudgetDetails_ru" xml:space="preserve">
+    <value>Позиции по бюджету</value>
+  </data>
+  <data name="sz3_BudgetDetails_en" xml:space="preserve">
+    <value>Positions under the budget</value>
+  </data>
+  <data name="sz3_Sum_ru" xml:space="preserve">
+    <value>Сумма&lt;BR&gt;&lt;span style="color:gray"&gt;Sum total&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_DocumentBasis_en" xml:space="preserve">
+    <value>The document - basis &lt;br&gt; (the account, the appendix to the contract etc.)</value>
+  </data>
+  <data name="sz3_Beneficiary_en" xml:space="preserve">
+    <value>Beneficiary</value>
+  </data>
+  <data name="sz3_CurrencyOfPayment_ru" xml:space="preserve">
+    <value>Валюта платежа&lt;BR&gt;&lt;span style="color:gray"&gt;Payment currency&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankDetails_ru" xml:space="preserve">
+    <value>Реквизиты&lt;br&gt;банка&lt;br&gt;корреспондента&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's details&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_PaymentDate_en" xml:space="preserve">
+    <value>Date of payment</value>
+  </data>
+  <data name="sz3_IntermediaryBankSwift_en" xml:space="preserve">
+    <value>Intermediary bank's Swift</value>
+  </data>
+  <data name="sz3_ThePayer_ru" xml:space="preserve">
+    <value>Плательщик&lt;br&gt;&lt;span style="color:gray"&gt;Ordering customer&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Passport_en" xml:space="preserve">
+    <value>Passport of the bargain</value>
+  </data>
+  <data name="sz3_CreateSWIFT_en" xml:space="preserve">
+    <value>create SWIFT</value>
+  </data>
+  <data name="sz3_BeneficiaryAddress_ru" xml:space="preserve">
+    <value>Адрес получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary address&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankSwift_ru" xml:space="preserve">
+    <value>Свифт банка корреспондента&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's Swift&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Notes_ru" xml:space="preserve">
+    <value>Описание документа в архиве&lt;BR&gt;(описание совершаемой операции)&lt;BR&gt;&lt;span style="color:gray"&gt;Description&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankAddress_ru" xml:space="preserve">
+    <value>&lt;nobr&gt;Адрес банка корреспондента&lt;/nobr&gt;&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's address&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_ThePayer_en" xml:space="preserve">
+    <value>Ordering customer</value>
+  </data>
+  <data name="sz3_DocumentBasis_ru" xml:space="preserve">
+    <value>Документ-основание&lt;br&gt;(счет, приложение к договору и т.п.)&lt;br&gt;&lt;span style="color:gray"&gt;Ground documents(bill, invoice, contract appendix and etc)&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryName_en" xml:space="preserve">
+    <value>Beneficiary full name </value>
+  </data>
+  <data name="sz3_BeneficiaryAddress_en" xml:space="preserve">
+    <value>Beneficiary address </value>
+  </data>
+  <data name="sz3_CurrencyOfPayment_en" xml:space="preserve">
+    <value>Currency of payment</value>
+  </data>
+  <data name="sz3_BeneficiaryBankAссount_ru" xml:space="preserve">
+    <value>Счет банка получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's bank  aссount&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBank_en" xml:space="preserve">
+    <value>Intermediary bank</value>
+  </data>
+  <data name="sz3_Passport_ru" xml:space="preserve">
+    <value>Паспорт сделки&lt;BR&gt;&lt;span style="color:gray"&gt;Deal registration certificate&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_PaymentPurpose_ru" xml:space="preserve">
+    <value>Назначение платежа (для П/П)&lt;%RenderCalculateNaznacheniePlatezhaButton(Response.Output);%&gt;&lt;BR&gt;&lt;span style="color:gray"&gt;Details of payment&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankAddress_en" xml:space="preserve">
+    <value>Beneficiary's bank addresss </value>
+  </data>
+  <data name="sz3_IntermediaryBank_ru" xml:space="preserve">
+    <value>Банк корреспондент&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_PaymentDate_ru" xml:space="preserve">
+    <value>Дата оплаты&lt;BR&gt;&lt;span style="color:gray"&gt;Payment date&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Contract_en" xml:space="preserve">
+    <value>Contract</value>
+  </data>
+  <data name="sz3_BeneficiaryName_ru" xml:space="preserve">
+    <value>Наименование получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary full name&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_CreateSWIFT_ru" xml:space="preserve">
+    <value>создать SWIFT</value>
+  </data>
+  <data name="sz3_Sum_en" xml:space="preserve">
+    <value>Sum</value>
+  </data>
+  <data name="sz3_BeneficiaryDetails_ru" xml:space="preserve">
+    <value>Реквизиты&lt;br&gt;получателя&lt;br&gt;&lt;nobr&gt;&lt;span style="color:gray"&gt;Beneficiary details&lt;/span&gt;&lt;/nobr&gt;</value>
+  </data>
+  <data name="sz3_Notes_en" xml:space="preserve">
+    <value>Description of the document in archive</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankName_ru" xml:space="preserve">
+    <value>Наименование банка получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's bank&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Contract_ru" xml:space="preserve">
+    <value>Договор &lt;BR&gt;&lt;span style="color:gray"&gt;Contract&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankName_en" xml:space="preserve">
+    <value>Beneficiary's bank</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankSwift_ru" xml:space="preserve">
+    <value>Свифт банка получателя&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary Swift&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankDetails_en" xml:space="preserve">
+    <value>Intermediary bank's details</value>
+  </data>
+  <data name="sz3_Beneficiary_et" xml:space="preserve">
+    <value>Saaja&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryAddress_et" xml:space="preserve">
+    <value>Saaja aadress&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary address&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryBankAссount_et" xml:space="preserve">
+    <value>Saaja panga konto&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's bank  aссount&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetails_et" xml:space="preserve">
+    <value>Rekvisiidid&lt;br&gt;получателя&lt;br&gt;&lt;nobr&gt;&lt;span style="color:gray"&gt;Beneficiary details&lt;/span&gt;&lt;/nobr&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankAddress_et" xml:space="preserve">
+    <value>Saaja panga aadress&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's addresss&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankName_et" xml:space="preserve">
+    <value>Saaja panga nimetus&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary's bank&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryDetailsBankSwift_et" xml:space="preserve">
+    <value>Saaja panga Swift&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary Swift&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryIBAN_et" xml:space="preserve">
+    <value>IBAN/Saaja konto&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary account&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BeneficiaryName_et" xml:space="preserve">
+    <value>Saaja nimetus&lt;br&gt;&lt;span style="color:gray"&gt;Beneficiary full name&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_BudgetDetails_et" xml:space="preserve">
+    <value>Eelarve positsioonid</value>
+  </data>
+  <data name="sz3_Contract_et" xml:space="preserve">
+    <value>Leping &lt;BR&gt;&lt;span style="color:gray"&gt;Contract&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_CreateSWIFT_et" xml:space="preserve">
+    <value>loo SWIFT</value>
+  </data>
+  <data name="sz3_CurrencyOfPayment_et" xml:space="preserve">
+    <value>Maksevaluuta&lt;BR&gt;&lt;span style="color:gray"&gt;Payment currency&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_DocumentBasis_et" xml:space="preserve">
+    <value>Alusdokument&lt;br&gt;(arve, lepingu lisa v.m.s.)&lt;br&gt;&lt;span style="color:gray"&gt;Ground documents(bill, invoice, contract appendix and etc)&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBank_et" xml:space="preserve">
+    <value>Korespondentpank&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankAddress_et" xml:space="preserve">
+    <value>&lt;nobr&gt;Korespondentpanga aadress&lt;/nobr&gt;&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's address&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankDetails_et" xml:space="preserve">
+    <value>Korrespondentpanga&lt;br&gt;rekvisiidid&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's details&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_IntermediaryBankSwift_et" xml:space="preserve">
+    <value>Korrespondentpanga Swift&lt;br&gt;&lt;span style="color:gray"&gt;Intermediary bank's Swift&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Notes_et" xml:space="preserve">
+    <value>Arhiivdokumendi kirjeldus&lt;BR&gt;(teostatava operatsiooni kirjeldus)&lt;BR&gt;&lt;span style="color:gray"&gt;Description&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Passport_et" xml:space="preserve">
+    <value>Tehnigu pass&lt;BR&gt;&lt;span style="color:gray"&gt;Deal registration certificate&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_PaymentDate_et" xml:space="preserve">
+    <value>Maksekuupäev&lt;BR&gt;&lt;span style="color:gray"&gt;Payment date&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_PaymentPurpose_et" xml:space="preserve">
+    <value>Makse otstarve&lt;%RenderCalculateNaznacheniePlatezhaButton(Response.Output);%&gt;&lt;BR&gt;&lt;span style="color:gray"&gt;Details of payment&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_Sum_et" xml:space="preserve">
+    <value>Summa&lt;BR&gt;&lt;span style="color:gray"&gt;Sum total&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_ThePayer_et" xml:space="preserve">
+    <value>Maksja&lt;br&gt;&lt;span style="color:gray"&gt;Ordering customer&lt;/span&gt;</value>
+  </data>
+  <data name="sz3_OrderCode_en" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="sz3_OrderCode_et" xml:space="preserve">
+    <value>Rakenduse</value>
+  </data>
+  <data name="sz3_OrderCode_ru" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+</root>

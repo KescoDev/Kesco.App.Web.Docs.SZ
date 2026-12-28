@@ -1,0 +1,711 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <ProductVersion>7.10.3077</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D7298422-64E8-495B-9FDC-8A587AA20365}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>sz</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>sz</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject />
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <UseIISExpress>false</UseIISExpress>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Management">
+      <Name>System.Management</Name>
+    </Reference>
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AllSZList.aspx.cs">
+      <DependentUpon>AllSZList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllSZList.aspx.designer.cs">
+      <DependentUpon>AllSZList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="AutoSZ.cs" />
+    <Compile Include="AutoSZInfo.cs" />
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Controller.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DistributionListButton.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DistributionListDSO.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DistributionListUserDSO.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DocMessenger.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DocTypeDsoEx.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\DocTypeEx.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\IntervalDatePicker.cs" />
+    <Compile Include="Controls\Resources\Container.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DistribDoc.aspx.cs">
+      <DependentUpon>DistribDoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistribDoc.aspx.designer.cs">
+      <DependentUpon>DistribDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Distrib\DistribPlace.aspx.cs">
+      <DependentUpon>DistribPlace.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Distrib\DistribPlace.aspx.designer.cs">
+      <DependentUpon>DistribPlace.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Distrib\DistribStore.aspx.cs">
+      <DependentUpon>DistribStore.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Distrib\DistribStore.aspx.designer.cs">
+      <DependentUpon>DistribStore.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Distrib\DistribTran.aspx.cs">
+      <DependentUpon>DistribTran.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Distrib\DistribTran.aspx.designer.cs">
+      <DependentUpon>DistribTran.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ListPage.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="M2.aspx.cs">
+      <DependentUpon>M2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="M2.aspx.designer.cs">
+      <DependentUpon>M2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="master.aspx.cs">
+      <DependentUpon>master.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="master.aspx.designer.cs">
+      <DependentUpon>master.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="menu.aspx.cs">
+      <DependentUpon>menu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="menu.aspx.designer.cs">
+      <DependentUpon>menu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mgr\Column.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\default.aspx.cs">
+      <DependentUpon>default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mgr\default.aspx.designer.cs">
+      <DependentUpon>default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mgr\Filter.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Import.aspx.cs">
+      <DependentUpon>Import.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mgr\Import.aspx.designer.cs">
+      <DependentUpon>Import.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mgr\MainData.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\DateOption.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\DateOptionFactory.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\EntitiesOption.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\EntitiesOptionFactory.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\NumberOptionFactory.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\Option.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\OptionFactory.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Options\StringOptionFactory.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\OptionValue.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\Page.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mgr\SessionTest.aspx.cs">
+      <DependentUpon>SessionTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mgr\SessionTest.aspx.designer.cs">
+      <DependentUpon>SessionTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mgr\State.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Mgr\SZItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="nlg.aspx.cs">
+      <DependentUpon>nlg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="nlg.aspx.designer.cs">
+      <DependentUpon>nlg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentSZList.aspx.cs">
+      <DependentUpon>PaymentSZList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentSZList.aspx.designer.cs">
+      <DependentUpon>PaymentSZList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ResourceAccessor.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Root.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="sendMessage.aspx.cs">
+      <DependentUpon>sendMessage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sendMessage.aspx.designer.cs">
+      <DependentUpon>sendMessage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="srv.asmx.cs">
+      <DependentUpon>srv.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="sz.aspx.cs">
+      <DependentUpon>sz.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz.aspx.designer.cs">
+      <DependentUpon>sz.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sz1.aspx.cs">
+      <DependentUpon>sz1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz1.aspx.designer.cs">
+      <DependentUpon>sz1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Sz1Controller.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="sz2.aspx.cs">
+      <DependentUpon>sz2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz2.aspx.designer.cs">
+      <DependentUpon>sz2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sz3.aspx.cs">
+      <DependentUpon>sz3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz3.aspx.designer.cs">
+      <DependentUpon>sz3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sz4.aspx.cs">
+      <DependentUpon>sz4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz4.aspx.designer.cs">
+      <DependentUpon>sz4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sz5.aspx.cs">
+      <DependentUpon>sz5.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sz5.aspx.designer.cs">
+      <DependentUpon>sz5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SZBudgetPosition.aspx.cs">
+      <DependentUpon>SZBudgetPosition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SZBudgetPosition.aspx.designer.cs">
+      <DependentUpon>SZBudgetPosition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SZMgr\Filter.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SZMgr\Page.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SZMgr\State.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SZPage.cs" />
+    <Compile Include="SzPosition.aspx.cs">
+      <DependentUpon>SzPosition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SzPosition.aspx.designer.cs">
+      <DependentUpon>SzPosition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="szRec.aspx.cs">
+      <DependentUpon>szRec.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="szRec.aspx.designer.cs">
+      <DependentUpon>szRec.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SZTranfer.aspx.cs">
+      <DependentUpon>SZTranfer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SZTranfer.aspx.designer.cs">
+      <DependentUpon>SZTranfer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SzZdPlan.aspx.cs">
+      <DependentUpon>SzZdPlan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SzZdPlan.aspx.designer.cs">
+      <DependentUpon>SzZdPlan.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="unpayed.aspx.cs">
+      <DependentUpon>unpayed.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="unpayed.aspx.designer.cs">
+      <DependentUpon>unpayed.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="V\sz1p1.aspx.cs">
+      <DependentUpon>sz1p1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="V\sz1p1.aspx.designer.cs">
+      <DependentUpon>sz1p1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="V\sz2p1.aspx.cs">
+      <DependentUpon>sz2p1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="V\sz2p1.aspx.designer.cs">
+      <DependentUpon>sz2p1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="V\sz3p1.aspx.cs">
+      <DependentUpon>sz3p1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="V\sz3p1.aspx.designer.cs">
+      <DependentUpon>sz3p1.aspx</DependentUpon>
+    </Compile>
+    <Content Include="AllSZList.aspx" />
+    <Content Include="ce.htm" />
+    <Content Include="Contact.aspx" />
+    <EmbeddedResource Include="Controls\Resources\IntervalDatePickerTemplate.htm" />
+    <Content Include="Controls\sizzle.min.js" />
+    <Content Include="DistribDoc.aspx" />
+    <Content Include="Distrib\DistribPlace.aspx" />
+    <Content Include="Distrib\DistribStore.aspx" />
+    <Content Include="Distrib\DistribTran.aspx" />
+    <Content Include="Global.asax">
+      <SubType>Component</SubType>
+    </Content>
+    <Content Include="Hlp\sz1.htm" />
+    <Content Include="Hlp\sz2.htm" />
+    <Content Include="Hlp\sz3.htm" />
+    <Content Include="Hlp\sz4.htm" />
+    <Content Include="Hlp\sz5.htm" />
+    <Content Include="Hlp\szZdPlan.htm" />
+    <Content Include="List\Default.aspx" />
+    <Content Include="List\Export.aspx" />
+    <Content Include="List\Filter.aspx" />
+    <Content Include="List\Schema.aspx" />
+    <Content Include="List\Web.config" />
+    <Content Include="M2.aspx" />
+    <Content Include="Main.aspx" />
+    <Content Include="master.aspx" />
+    <Content Include="menu.aspx" />
+    <Content Include="menu.htm" />
+    <Content Include="Mgr\default.aspx" />
+    <Content Include="Mgr\Import.aspx" />
+    <Content Include="Mgr\SessionTest.aspx" />
+    <Content Include="NalogPeriodInfo.htm" />
+    <Content Include="NalogPeriodInfoEn.htm" />
+    <Content Include="NalogPeriodInfoRu.htm" />
+    <Content Include="nlg.aspx" />
+    <Content Include="PaymentSZList.aspx" />
+    <Content Include="sendMessage.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="srv.asmx" />
+    <Content Include="sz.aspx" />
+    <Content Include="sz1.aspx" />
+    <Content Include="sz2.aspx" />
+    <Content Include="sz3.aspx" />
+    <Content Include="sz4.aspx" />
+    <Content Include="sz5.aspx" />
+    <Content Include="SZBudgetPosition.aspx" />
+    <Content Include="SzPosition.aspx" />
+    <Content Include="szRec.aspx" />
+    <Content Include="szStyles.css" />
+    <Content Include="SZTranfer.aspx" />
+    <Content Include="SzZdPlan.aspx" />
+    <Content Include="ToolBar.js" />
+    <Content Include="unpayed.aspx" />
+    <Content Include="V\sz1p1.aspx" />
+    <Content Include="V\sz2p1.aspx" />
+    <Content Include="V\sz3p1.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <EmbeddedResource Include="AllSZList.aspx.resx">
+      <DependentUpon>AllSZList.aspx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllSZList_LabelList.resX" />
+    <EmbeddedResource Include="Contact.aspx.resx">
+      <DependentUpon>Contact.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\Resources\Container.et.resx" />
+    <EmbeddedResource Include="Controls\Resources\Container.resx">
+      <DependentUpon>Container.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\Resources\Container.ru.resx" />
+    <EmbeddedResource Include="DistribDoc.aspx.resx">
+      <DependentUpon>DistribDoc.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Distrib\DistribPlace.aspx.resx">
+      <DependentUpon>DistribPlace.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Distrib\DistribStore.aspx.resx">
+      <DependentUpon>DistribStore.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Distrib\DistribTran.aspx.resx">
+      <DependentUpon>DistribTran.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Global.asax.resx">
+      <DependentUpon>Global.asax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M2.aspx.resx">
+      <DependentUpon>M2.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="master.aspx.resx">
+      <DependentUpon>master.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu.aspx.resx">
+      <DependentUpon>menu.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mgr\default.aspx.resx">
+      <DependentUpon>default.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mgr\Import.aspx.resx">
+      <DependentUpon>Import.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mgr\SessionTest.aspx.resx">
+      <DependentUpon>SessionTest.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nlg.aspx.resx">
+      <DependentUpon>nlg.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NTF_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentSZList.aspx.resx">
+      <DependentUpon>PaymentSZList.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentSZList_LabelList.resX" />
+    <EmbeddedResource Include="sendMessage.aspx.resx">
+      <DependentUpon>sendMessage.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="srv.asmx.et.resx">
+      <DependentUpon>srv.asmx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="srv.asmx.resx">
+      <DependentUpon>srv.asmx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="srv.asmx.ru.resx">
+      <DependentUpon>srv.asmx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz.aspx.resx">
+      <DependentUpon>sz.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz1.aspx.en.resX">
+      <DependentUpon>sz1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz1.aspx.resx">
+      <DependentUpon>sz1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz1.aspx.ru.resx">
+      <DependentUpon>sz1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz1_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz2.aspx.resx">
+      <DependentUpon>sz2.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz2_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz3.aspx.resx">
+      <DependentUpon>sz3.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz3_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz4.aspx.resx">
+      <DependentUpon>sz4.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz4_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz5.aspx.resx">
+      <DependentUpon>sz5.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sz5_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SZBudgetPosition.aspx.resx">
+      <DependentUpon>SZBudgetPosition.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SzPosition.aspx.resx">
+      <DependentUpon>SzPosition.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SzPosition_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="szRec.aspx.resx">
+      <DependentUpon>szRec.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SZTranfer.aspx.resx">
+      <DependentUpon>SZTranfer.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SZTranfer_LabelList.resX" />
+    <EmbeddedResource Include="SzZdPlan.aspx.resx">
+      <DependentUpon>SzZdPlan.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="unpayed.aspx.et.resx">
+      <DependentUpon>unpayed.aspx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="unpayed.aspx.resx">
+      <DependentUpon>unpayed.aspx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="unpayed.aspx.ru.resx">
+      <DependentUpon>unpayed.aspx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="V\NTF_LabelList.resX">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="V\sz1p1.aspx.resx">
+      <DependentUpon>sz1p1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="V\sz2p1.aspx.resx">
+      <DependentUpon>sz2p1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="V\sz3p1.aspx.resx">
+      <DependentUpon>sz3p1.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Hlp\sz1.files\" />
+    <Folder Include="Hlp\sz2.files\" />
+    <Folder Include="Hlp\sz3.files\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kesco.Lib.Log\Kesco.Lib.Log.csproj">
+      <Project>{FC924B22-160A-4F7F-98EB-63E420DE694E}</Project>
+      <Name>Kesco.Lib.Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Config\Kesco.Lib.Web.Config.csproj">
+      <Project>{1B2ED593-CFC4-4C0E-980B-A407D506016A}</Project>
+      <Name>Kesco.Lib.Web.Config</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.ConvertExtention\Kesco.Lib.Web.ConvertExtention.csproj">
+      <Project>{54285838-8D58-4BF0-9756-A2AD66E1524B}</Project>
+      <Name>Kesco.Lib.Web.ConvertExtention</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Corporate\Kesco.Lib.Web.Corporate.csproj">
+      <Project>{391C207C-B9C6-43D3-9A92-69A60B6C6E32}</Project>
+      <Name>Kesco.Lib.Web.Corporate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DataObjectModel\Kesco.Lib.Web.DataObjectModel.csproj">
+      <Project>{88C502A2-4FCD-4D27-9D6D-74ED1A5F3C8F}</Project>
+      <Name>Kesco.Lib.Web.DataObjectModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DBManager\Kesco.Lib.Web.DBManager.csproj">
+      <Project>{8066C459-DFDE-49E3-A051-B189B895FA96}</Project>
+      <Name>Kesco.Lib.Web.DBManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DocTypes\Kesco.Lib.Web.DocTypes.csproj">
+      <Project>{35D2BE11-B756-4C51-918F-A1E9333D676C}</Project>
+      <Name>Kesco.Lib.Web.DocTypes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Entities\Kesco.Lib.Web.Entities.csproj">
+      <Project>{0F8976F3-D31F-4545-8637-4C505D799B82}</Project>
+      <Name>Kesco.Lib.Web.Entities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent>if  "$(ConfigurationName)" == "Release"  $(SolutionDir)_Application.cmd $(SolutionDir) $(ProjectName)</PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50366</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/Docs/sz</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

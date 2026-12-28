@@ -1,0 +1,1255 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 1.3
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">1.3</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1">this is my long string</data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        [base64 mime encoded serialized .NET Framework object]
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        [base64 mime encoded string representing a byte array form of the .NET Framework object]
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used forserialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="NTF_WorkWithRealizationDocCompleted_ru">
+		<value>работа с документом реализации не завершена</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchDogovor2_ru">
+		<value>не соответствует указанному в договоре</value>
+	</data>
+	<data name="NTF_Currency_ru">
+		<value>валюта</value>
+	</data>
+	<data name="NTF_NoParametersByAttachment_en">
+		<value>no parameters under the attachment</value>
+	</data>
+	<data name="NTF_BSPlatelschikIsNotMatch_en">
+		<value>bank account does not correspond to the payer</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchDogovor_ru">
+		<value>не по договору</value>
+	</data>
+  <data name="NTF_PersonNotHasBProject_ru">
+    <value>выбранное лицо, не является компанией холдинга</value>
+  </data>
+	<data name="NTF_PaymentDateIsEarlierDocumentDate_en">
+		<value>term of payment has come(stepped) before date of creation of the document</value>
+	</data>
+	<data name="NTF_RSIsNotAvailable_ru">
+		<value>р/с недоступен</value>
+	</data>
+	<data name="NTF_PaymentSumShouldBeMoreZero_ru">
+		<value>Сумма оплаты должна быть больше нуля</value>
+	</data>
+
+  <data name="NTF_PaymentNo_OKATO_OKTMO_ru">
+    <value>Не указан код территориального образования</value>
+  </data>
+
+  <data name="NTF_PaymentNo_OKTMO_LEN_ru">
+    <value>Длина ОКTMO должна быть или 8 или 11 цифр</value>
+  </data>
+  
+
+  <data name="NTF_No_ru">
+		<value>Нет</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie2_en">
+		<value>does not correspond specified in the attachment</value>
+	</data>
+	<data name="NTF_NecessarySpecifyDocumentBasis_ru">
+		<value>Необходимо указать либо договор, либо документ-основание.</value>
+	</data>
+	<data name="NTF_DocsUnloaded_ru">
+		<value>документы выгружены</value>
+	</data>
+	<data name="NTF_ContractOperateExpires_ru">
+		<value>срок действия договора истек </value>
+	</data>
+	<data name="NTF_ContractOperateExpires_en">
+		<value>contract operate expires </value>
+	</data>
+	<data name="NTF_OpenDocArchiveDoc_en">
+		<value>open in Archive of documents</value>
+	</data>
+	<data name="NTF_FillPayerField_ru">
+		<value>Заполните поле 'Плательщик'</value>
+	</data>
+	<data name="NTF_BSPlatelschikIsNotMatch_ru">
+		<value>банковский счет не соответствует плательщику</value>
+	</data>
+	<data name="NTF_DocumentRealizationNoElectronicForm_ru">
+		<value>документ реализации не имеет электронной формы</value>
+	</data>
+	<data name="NTF_Signed_ru">
+		<value>Подписан</value>
+	</data>
+	<data name="NTF_RSProdavetsIsNotMatch_en">
+		<value>r/s does not correspond to the supplier</value>
+	</data>
+	<data name="NTF_Sum_en">
+		<value>Sum</value>
+	</data>
+	<data name="NTF_NecessarySpecifyAttachment_en">
+		<value>Necessary specify the attachment since in the contract is specified: detailed interline accounting - "by attachment"</value>
+	</data>
+	<data name="NTF_ContractNotSpecified_en">
+		<value>contract is not specified</value>
+	</data>
+	<data name="NTF_NoRightsForUnloadingDocs_ru">
+		<value>не хватает прав для выгрузки документов по указанному пути.</value>
+	</data>
+	<data name="NTF_NecessaryFillYellowColorFields_ru">
+		<value>Небходимо заполнить поля, выделенные желтым цветом</value>
+	</data>
+	<data name="NTF_SkladPostavshikIsNotMatch_en">
+		<value>the warehouse does not correspond to the supplier</value>
+	</data>
+	<data name="NTF_DocHasNoElectronicForm_ru">
+		<value>- документ не имеет электронной формы</value>
+	</data>
+	<data name="NTF_PersonIsNotAvailable_en">
+		<value>person is inaccessible</value>
+	</data>
+	<data name="NTF_SpecifyOrg_ru">
+		<value>укажите организацию</value>
+	</data>
+	<data name="NTF_Person_Inn_en">
+		<value>&lt; INN is not specified &gt;</value>
+	</data>
+	<data name="NTF_Description_en">
+		<value>Description</value>
+	</data>
+	<data name="NTF_Date_ru">
+		<value>Дата</value>
+	</data>
+	<data name="NTF_VATSum_ru">
+		<value>Сумма НДС</value>
+	</data>
+	<data name="NTF_SpecifyUnloadingPeriod_ru">
+		<value>укажите период выгрузки</value>
+	</data>
+	<data name="NTF_AddresseeNotAccountManager_en">
+		<value>addressee is not the manager of the account</value>
+	</data>
+	<data name="NTF_PersonIsNotAvailable_ru">
+		<value>лицо недоступно</value>
+	</data>
+	<data name="NTF_DocsNotChosen_ru">
+		<value>Не выбраны документы для выгрузки</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotAvailable_en">
+		<value>bank is not accessible</value>
+	</data>
+	<data name="NTF_ImpossibleCheckAttechment_ru">
+		<value>невозможно проверить сроки действия приложения</value>
+	</data>
+	<data name="NTF_PreviousDocumentNotFound_ru">
+		<value>Предыдущей документ этого плательщика не найдено.</value>
+	</data>
+	<data name="NTF_DocsNotFound_en">
+		<value>suitable documents it is not found (change прарметры, update the list)</value>
+	</data>
+	<data name="NTF_VATIsNotTaxed_ru">
+		<value>НДС не облагается</value>
+	</data>
+	<data name="NTF_SkladPlatelschikIsNotMatch_en">
+		<value>the warehouse does not correspond to the payer</value>
+	</data>
+	<data name="NTF_Person_Swift_ru">
+		<value>&lt;SWIFT не указан&gt;</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPayer_en">
+		<value>Necessary to specify the payer all over again.</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameRus_en">
+		<value>there is absent an rus. name of the person</value>
+	</data>
+	<data name="NTF_NotValid_en">
+		<value>does not operate</value>
+	</data>
+	<data name="NTF_VATSum_en">
+		<value>VAT sum</value>
+	</data>
+	<data name="NTF_BSPostavshikIsNotMatch_ru">
+		<value>банковский счет не соответствует поставщику</value>
+	</data>
+	<data name="NTF_NecessaryFillYellowColorFields_en">
+		<value>Necessary to fill in the fields allocated with yellow color</value>
+	</data>
+	<data name="NTF_ImpossibleToCheckContract_ru">
+		<value>невозможно проверить сроки действия договора</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithVATSum_en">
+		<value>Sum of payment does not converge with a total sum on</value>
+	</data>
+	<data name="NTF_NotValid_ru">
+		<value>не действует</value>
+	</data>
+	<data name="NTF_NotValidAt_en">
+		<value>Does not operate on {0}</value>
+	</data>
+	<data name="NTF_BSGPIsNotMatch_en">
+		<value>The bank account does not correspond consignee</value>
+	</data>
+	<data name="NTF_RSPoluchatelIsNotMatch_ru">
+		<value>р/с не соответствует получателю</value>
+	</data>
+	<data name="NTF_BankClientNotChosen_en">
+		<value>Bank client is not chosen, it is necessary to specify the organization and bank</value>
+	</data>
+	<data name="NTF_SumIsNotSpecified_ru">
+		<value>Не указана сумма.</value>
+	</data>
+	<data name="NTF_RSPostavshikIsNotMatch_en">
+		<value>r/s does not correspond to the supplier</value>
+	</data>
+	<data name="NTF_IncludingVAT_en">
+		<value>including VAT</value>
+	</data>
+	<data name="NTF_Person_Ks_en">
+		<value>&lt; k/s is not specified &gt;</value>
+	</data>
+	<data name="NTF_NoElectronicForm_ru">
+		<value>не имеет электронной формы</value>
+	</data>
+	<data name="NTF_CalculationImpossible_ru">
+		<value>Расчет невозможен. Нет курса</value>
+	</data>
+	<data name="NTF_Ruble_ru">
+		<value>рубли</value>
+	</data>
+	<data name="NTF_SkladPlatelschikIsNotMatch_ru">
+		<value>склад не соответствует плательщику</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressLat_ru">
+		<value>отсутствует адрес лат.</value>
+	</data>
+	<data name="NTF_DataUploaded_en">
+		<value>The data are uploaded.\nCheck up correctness of filling.</value>
+	</data>
+	<data name="NTF_Budget_ru">
+		<value>Статья бюджета</value>
+	</data>
+	<data name="NTF_DogSummNotEqual_en">
+		<value>Contract sum not equal present</value>
+	</data>
+	<data name="NTF_DogSummNotEqual_ru">
+		<value>сумма указанная в договоре не совпадает с суммой служебной записки</value>
+	</data>
+	<data name="NTF_DocHasNotEForm_en">
+		<value>is absent parameters under the contract</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithVATSum_ru">
+		<value>сумма платежа не сходится с общей суммой на</value>
+	</data>
+	<data name="NTF_Description_ru">
+		<value>Описание</value>
+	</data>
+	<data name="NTF_DocumentAlreadyAtList_ru">
+		<value>Документ уже присутствует в списке</value>
+	</data>
+	<data name="NTF_NotSignbyKurator_en">
+		<value>Payment memorandum is not signed by the curator of the contract</value>
+	</data>
+	<data name="NTF_NoAccessToDocumentRealization_en">
+		<value>no access to the document of realization</value>
+	</data>
+	<data name="NTF_Completed_ru">
+		<value>Завершен</value>
+	</data>
+	<data name="NTF_Person_Kpp_en">
+		<value>&lt; KPP is not specified &gt;</value>
+	</data>
+	<data name="NTF_DocsUnloaded_en">
+		<value>Documents are unloaded</value>
+	</data>
+	<data name="NTF_PreviousDocumentNotFound_en">
+		<value>Previous the document of this payer it is not found.</value>
+	</data>
+	<data name="NTF_SpecifyOrg_en">
+		<value>Specify organization</value>
+	</data>
+	<data name="NTF_ChooseAccounts_ru">
+		<value>укажите банковский счет</value>
+	</data>
+	<data name="NTF_IsNotSignedByContractManager_ru">
+		<value>приложение не подписано администратором договоров</value>
+	</data>
+	<data name="NTF_PersonHasNotInn_ru">
+		<value>не указан ИНН</value>
+	</data>
+	<data name="NTF_Person_Bik_en">
+		<value>&lt; BIK is not specified &gt;</value>
+	</data>
+	<data name="NTF_PurposeShouldBeFillediInEnglish_en">
+		<value>Purpose of payment should be filled in English</value>
+	</data>
+	<data name="NTF_ContractStartsOperate_en">
+		<value>validity of the contract expires</value>
+	</data>
+	<data name="NTF_BSGOIsNotMatch_en">
+		<value>bank account does not correspond consignor of goods</value>
+	</data>
+	<data name="NTF_RSProdavetsIsNotMatch_ru">
+		<value>р/с не соответствует продавцу</value>
+	</data>
+	<data name="NTF_PresumableVATSumValue_en">
+		<value>Presumable value of the sum of the VAT</value>
+	</data>
+	<data name="NTF_PersonIsNotRFResident_ru">
+		<value>лицо не является резидентом РФ</value>
+	</data>
+	<data name="NTF_CreatePaymentAssignment_ru">
+		<value>создать платежное поручение</value>
+	</data>
+	<data name="NTF_NotAvailable_ru">
+		<value>недоступен</value>
+	</data>
+	<data name="NTF_IncludingVAT_ru">
+		<value>в т.ч. НДС</value>
+	</data>
+	<data name="NTF_Signed_en">
+		<value>Signed</value>
+	</data>
+	<data name="NTF_Budget_en">
+		<value>Clause of the budget</value>
+	</data>
+	<data name="NTF_Person_Ks_ru">
+		<value>&lt;кор.счет не указан&gt;</value>
+	</data>
+	<data name="NTF_NoElectronicForm_en">
+		<value>has no electronic form</value>
+	</data>
+	<data name="NTF_BankClientNotChosen_ru">
+		<value>БанкКлиент не выбран, необходимо указать организацию и банк</value>
+	</data>
+	<data name="NTF_TypeNDS_en">
+		<value>Type VAT</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameLat_ru">
+		<value>отсутствует лат. наименование лица</value>
+	</data>
+	<data name="NTF_Number_en">
+		<value>Number</value>
+	</data>
+	<data name="NTF_BSGPIsNotMatch_ru">
+		<value>банковский счет не соответствует грузополучателю</value>
+	</data>
+	<data name="NTF_PersonHasNotKpp_en">
+		<value>KPP is not specified</value>
+	</data>
+	<data name="NTF_Currency_en">
+		<value>currency</value>
+	</data>
+	<data name="NTF_AddresseeNotAccountManager_ru">
+		<value>получатель не является распорядителем счета</value>
+	</data>
+	<data name="NTF_DataUploaded_ru">
+		<value>Данные загружены.\nПроверьте правильность заполнения.</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie_en">
+		<value>not under the attachment</value>
+	</data>
+	<data name="NTF_PersonCardIsNotAvailable_ru">
+		<value>отсутставуют данные по лицу на {0}</value>
+	</data>
+	<data name="NTF_DocIsNotAccessible_ru">
+		<value>документ не доступен</value>
+	</data>
+	<data name="NTF_PolBankIsNotPolRSRasporyaditel_ru">
+		<value>банк получателя не является распорядителем счета</value>
+	</data>
+	<data name="NTF_PersonIsNotChecked_en">
+		<value>it is not checked up</value>
+	</data>
+	<data name="NTF_SpecifyUnloadingPeriod_en">
+		<value>specify the period of a unloading</value>
+	</data>
+	<data name="NTF_DocsNotChosen_en">
+		<value>Documents for a unloading are not chosen</value>
+	</data>
+	<data name="NTF_PaymentExpired_en">
+		<value>payment is delayed</value>
+	</data>
+	<data name="NTF_Completed_en">
+		<value>Completed</value>
+	</data>
+	<data name="NTF_PersonHasNotSwift_en">
+		<value>SWIFT is not specified</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressLat_en">
+		<value>there is no  lat address.</value>
+	</data>
+	<data name="NTF_NoRightsForUnloadingDocs_en">
+		<value>There are no rights for a unloading of documents on the specified way.</value>
+	</data>
+	<data name="NTF_PurposeShouldBeFillediInEnglish_ru">
+		<value>Назначение платежа должно быть заполнено на английском языке</value>
+	</data>
+	<data name="NTF_VAT_ru">
+		<value>НДС</value>
+	</data>
+	<data name="NTF_SpecifyPositionsOfClausesTheBudget_ru">
+		<value>Укажите позиции статей бюджет</value>
+	</data>
+	<data name="NTF_SpecifyPositionsOfClausesTheBudget_en">
+		<value>Specify positions of clauses the budget</value>
+	</data>
+	<data name="NTF_PaymentAssignments_en">
+		<value>Payment assignments</value>
+	</data>
+	<data name="NTF_Person_Bik_ru">
+		<value>&lt;БИК не указан&gt;</value>
+	</data>
+	<data name="NTF_DocumentRealizationIsNotSpecified_ru">
+		<value>не указан документ реализации</value>
+	</data>
+	<data name="NTF_UnloadingPeriodSpecifiedIncorrectly_ru">
+		<value>период выгрузки указан неверно</value>
+	</data>
+	<data name="NTF_IsNoRussiaResident_en">
+		<value>is not the resident of Russia</value>
+	</data>
+	<data name="NTF_RSPokupatelIsNotMatch_ru">
+		<value>р/с не соответствует покупателю</value>
+	</data>
+	<data name="NTF_AttachmentStartOperate_en">
+		<value>attachment starts to operate with </value>
+	</data>
+	<data name="NTF_PaymentDateIsEarlierDocumentDate_ru">
+		<value>- дата оплаты меньше даты служебной записки</value>
+	</data>
+	<data name="NTF_CreatePaymentAssignment_en">
+		<value>create the payment assignment</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchDogovor2_en">
+		<value>does not correspond specified in the contract</value>
+	</data>
+	<data name="NTF_DocumentAlreadyAtList_en">
+		<value>Document already is present at the list</value>
+	</data>
+	<data name="NTF_SumIsNotSpecified_en">
+		<value>Sum is not specified.</value>
+	</data>
+	<data name="NTF_ImpossibleCheckAttechment_en">
+		<value>impossible to check up validities of the appendix </value>
+	</data>
+	<data name="NTF_PersonHasNotBik_en">
+		<value>BIK is not specified</value>
+	</data>
+	<data name="NTF_DocIsNotFinished_ru">
+		<value>не выполнен</value>
+	</data>
+	<data name="NTF_NotValidAt_ru">
+		<value>не действует на {0}</value>
+	</data>
+	<data name="NTF_DocIsNotSigned_ru">
+		<value>не подписан</value>
+	</data>
+	<data name="NTF_PersonHasNotKs_en">
+		<value>k/s is not specified</value>
+	</data>
+	<data name="NTF_PaymentSumShouldBeMoreZero_en">
+		<value>Sum of payment should be more zero</value>
+	</data>
+  <data name="NTF_PaymentNo_OKATO_OKTMO_en">
+    <value>Unknown territorial code</value>
+  </data>
+  <data name="NTF_PaymentNo_OKTMO_LEN_en">
+    <value>OKTMO length must be either 8 or 11 digits</value>
+  </data>
+  
+  <data name="NTF_RSCurrencyIsNotMatchPaymentCurrency_en">
+		<value>currency of the account does not correspond(meet) to currency of payment</value>
+	</data>
+	<data name="NTF_RSPokupatelIsNotMatch_en">
+		<value>r/s does not correspond to the buyer</value>
+	</data>
+	<data name="NTF_NoAccessToDocumentRealization_ru">
+		<value>нет доступа к документу реализации</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPassport_en">
+		<value>Addressee not the resident of the Russian Federation. Necessary specify the passport of the bargain.</value>
+	</data>
+	<data name="NTF_DocHasNoElectronicForm_en">
+		<value>document has no electronic form</value>
+	</data>
+	<data name="NTF_PassportIsNotSpecified_en">
+		<value>Amount memo exceeds the equivalent of 50,000 U.S. dollars at the exchange rate of foreign currencies against the ruble, enter the transaction passport!</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotChecked_ru">
+		<value>банк не проверен</value>
+	</data>
+	<data name="NTF_BSPostavshikIsNotMatch_en">
+		<value>bank account does not correspond to the supplier</value>
+	</data>
+	<data name="NTF_RSCurrencyIsNotMatchPaymentCurrency_ru">
+		<value>валюта счета не соответствует валюте платежа</value>
+	</data>
+	<data name="NTF_Person_Inn_ru">
+		<value>&lt;ИНН не указан&gt;</value>
+	</data>
+	<data name="NTF_AddresseeBankNotAccountManager_en">
+		<value>bank of the addressee is not the manager of the account</value>
+	</data>
+	<data name="NTF_ValidityAtachmentExpires_en">
+		<value>attchment validiting expires </value>
+	</data>
+	<data name="NTF_PolBankIsNotPolRSRasporyaditel_en">
+		<value>bank of the addressee is not the manager of the account</value>
+	</data>
+	<data name="NTF_ImpossibleToCheckContract_en">
+		<value>impossible to check up validities of the contract</value>
+	</data>
+	<data name="NTF_VATZero_en">
+		<value>VAT 0 %</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchDogovor_en">
+		<value>not under the contract</value>
+	</data>
+  <data name="NTF_PersonNotHasBProject_en">
+    <value>the person selected is not a holding company</value>
+  </data>
+	<data name="NTF_CalculationImpossible_en">
+		<value>Calculation is impossible. There is no rate</value>
+	</data>
+	<data name="NTF_ContractStartsOperate_ru">
+		<value>договор начнёт действовать </value>
+	</data>
+	<data name="NTF_PersonIsRFResident_ru">
+		<value>лицо является резидентом РФ</value>
+	</data>
+	<data name="NTF_IsNoRussiaResident_ru">
+		<value>не является резидентом России</value>
+	</data>
+	<data name="NTF_Sum_ru">
+		<value>Сумма</value>
+	</data>
+	<data name="NTF_Date_en">
+		<value>Date</value>
+	</data>
+	<data name="NTF_SkladPostavshikIsNotMatch_ru">
+		<value>склад не соответствует поставщику</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressRus_ru">
+		<value>отсутствует адрес рус.</value>
+	</data>
+	<data name="NTF_TypeNDS_ru">
+		<value>Укажите НДС</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotChecked_en">
+		<value>bank is not checked up</value>
+	</data>
+	<data name="NTF_PersonHasNotSwift_ru">
+		<value>не указан SWIFT</value>
+	</data>
+	<data name="NTF_AddresseeBankNotAccountManager_ru">
+		<value>банк получателя не является распорядителем счета</value>
+	</data>
+	<data name="NTF_PaymentAssignments_ru">
+		<value>Платежные поручения</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressRus_en">
+		<value>there is no rus address.</value>
+	</data>
+	<data name="NTF_NecessarySpecifyDocumentBasis_en">
+		<value>Necessary specify either the contract, or the document - basis.</value>
+	</data>
+	<data name="NTF_DocHasNotEForm_ru">
+		<value>отсутствует параметры по договору</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPayer_ru">
+		<value>Необходимо сначала указать плательщика.</value>
+	</data>
+	<data name="NTF_PersonHasNotKs_ru">
+		<value>не указан кор.счет</value>
+	</data>
+	<data name="NTF_ValidityAtachmentExpires_ru">
+		<value>срок действия приложения истекает</value>
+	</data>
+	<data name="NTF_SumWithVAT_en">
+		<value>Sum with VAT</value>
+	</data>
+	<data name="NTF_DocumentRealizationNoElectronicForm_en">
+		<value>document of realization has no electronic form</value>
+	</data>
+	<data name="NTF_NecessarySpecifyAttachment_ru">
+		<value>Необходимо указать приложение, т.к. в договоре указано: детализация взаиморасчетов - «по приложению»</value>
+	</data>
+	<data name="NTF_WorkWithRealizationDocCompleted_en">
+		<value>work with the document of realization is not completed</value>
+	</data>
+	<data name="NTF_OpenDocArchiveDoc_ru">
+		<value>открыть в Архиве документов</value>
+	</data>
+	<data name="NTF_No_en">
+		<value>No</value>
+	</data>
+	<data name="NTF_DocIsNotFinished_en">
+		<value>it is not executed</value>
+	</data>
+	<data name="NTF_RSCurrencyIsNotMatchSCH_en">
+		<value>currency of the account does not correspond to currency of the document</value>
+	</data>
+	<data name="NTF_DocIsNotSigned_en">
+		<value>it is not signed</value>
+	</data>
+	<data name="NTF_RSHranitelCardIsNotAvailable_en">
+		<value>there are no data on bank on {0}</value>
+	</data>
+	<data name="NTF_RSPoluchatelIsNotMatch_en">
+		<value>r/s does not correspond to the addressee</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameRus_ru">
+		<value>отсутствует рус. наименование лица</value>
+	</data>
+
+  <data name="NTF_PersonNoCard_en">
+    <value>no details of the bank on the date of payment</value>
+  </data>
+  <data name="NTF_PersonNoCard_ru">
+    <value>отсутствуют реквизиты банка на дату платежа</value>
+  </data>
+  <data name="NTF_PersonNoCard_et">
+    <value>puuduvad andmed panka maksmise kuupäevast</value>
+  </data>
+  
+  
+	<data name="NTF_RSPostavshikIsNotMatch_ru">
+		<value>р/с не соответствует поставщику</value>
+	</data>
+	<data name="NTF_SpecifyBank_ru">
+		<value>Укажите банк</value>
+	</data>
+	<data name="NTF_DocsNotFound_ru">
+		<value>подходящих документов не найдено (измените прарметры, обновите список)</value>
+	</data>
+	<data name="NTF_Ruble_en">
+		<value>roubles</value>
+	</data>
+	<data name="NTF_PersonHasNotInn_en">
+		<value>INN is not specified</value>
+	</data>
+	<data name="NTF_PersonHasNotBik_ru">
+		<value>не указан БИК</value>
+	</data>
+	<data name="NTF_PaymentExpired_ru">
+		<value>платеж просрочен</value>
+	</data>
+	<data name="NTF_AttachmentStartOperate_ru">
+		<value>приложение начинает действовать с </value>
+	</data>
+	<data name="NTF_PersonIsNotRFResident_en">
+		<value>person is not the resident of the Russian Federation</value>
+	</data>
+	<data name="NTF_RSPlatelschikIsNotMatch_en">
+		<value>r/s does not correspond to the payer</value>
+	</data>
+	<data name="NTF_DocumentRealizationIsNotSpecified_en">
+		<value>document of realization is not specified</value>
+	</data>
+	<data name="NTF_UnloadingPeriodSpecifiedIncorrectly_en">
+		<value>period of a unloading is specified incorrectly</value>
+	</data>
+	<data name="NTF_NoParametersByAttachment_ru">
+		<value>отсутствуют параметры по приложению</value>
+	</data>
+	<data name="NTF_Person_Kpp_ru">
+		<value>&lt;КПП не указан&gt;</value>
+	</data>
+	<data name="NTF_PersonIsNotChecked_ru">
+		<value>не проверено</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie2_ru">
+		<value>не соответствует указанному в приложение</value>
+	</data>
+	<data name="NTF_RSPlatelschikIsNotMatch_ru">
+		<value>р/с не соответствует плательщику</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotAvailable_ru">
+		<value>банк не доступен</value>
+	</data>
+	<data name="NTF_PersonHasNotKpp_ru">
+		<value>не указан КПП</value>
+	</data>
+	<data name="NTF_Person_Swift_en">
+		<value>&lt;SWIFT is not specified&gt;</value>
+	</data>
+	<data name="NTF_VATIsNotTaxed_en">
+		<value>VAT is not taxed</value>
+	</data>
+	<data name="NTF_Yes_en">
+		<value>Yes</value>
+	</data>
+	<data name="NTF_VAT_en">
+		<value>VAT</value>
+	</data>
+	<data name="NTF_PersonCardIsNotAvailable_en">
+		<value>there are no data on the person on {0}</value>
+	</data>
+	<data name="NTF_IsNotSignedByContractManager_en">
+		<value>is not signed by the manager of contracts</value>
+	</data>
+	<data name="NTF_PresumableVATSumValue_ru">
+		<value>Предположительное значение суммы НДС</value>
+	</data>
+	<data name="NTF_FillPayerField_en">
+		<value>Fill in a field 'Payer'</value>
+	</data>
+	<data name="NTF_ContractNotSpecified_ru">
+		<value>не указан договор</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameLat_en">
+		<value>there is absent an lat. name of the person</value>
+	</data>
+	<data name="NTF_RSCurrencyIsNotMatchSCH_ru">
+		<value>валюта счета не соответствует валюте документа</value>
+	</data>
+	<data name="NTF_BSGOIsNotMatch_ru">
+		<value>банковский счет не соответствует грузоотправителю</value>
+	</data>
+	<data name="NTF_RSHranitelCardIsNotAvailable_ru">
+		<value>отсутставуют данные по банку на {0}</value>
+	</data>
+	<data name="NTF_PassportIsNotSpecified_ru">
+		<value>Сумма служебной записки превышает в эквиваленте 50 000 долларов США по курсу иностранных валют к рублю, укажите паспорт сделки!</value>
+	</data>
+	<data name="NTF_VATZero_ru">
+		<value>НДС 0 %</value>
+	</data>
+	<data name="NTF_ChooseAccounts_en">
+		<value>выберите счета</value>
+	</data>
+	<data name="NTF_NotSignbyKurator_ru">
+		<value>Служебная записка не подписана куратором договора</value>
+	</data>
+	<data name="NTF_SpecifyBank_en">
+		<value>Specify bank</value>
+	</data>
+	<data name="NTF_NotAvailable_en">
+		<value>inaccessible</value>
+	</data>
+	<data name="NTF_Yes_ru">
+		<value>Да</value>
+	</data>
+	<data name="NTF_Number_ru">
+		<value>Номер</value>
+	</data>
+	<data name="NTF_RSIsNotAvailable_en">
+		<value>r/s is inaccessible</value>
+	</data>
+	<data name="NTF_DocIsNotAccessible_en">
+		<value>document is not accessible</value>
+	</data>
+	<data name="NTF_PersonIsRFResident_en">
+		<value>person is the resident of the Russian Federation</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPassport_ru">
+		<value>Получатель не резидент РФ. Необходимо указать паспорт сделки.</value>
+	</data>
+	<data name="NTF_SumWithVAT_ru">
+		<value>Сумма с НДС</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie_ru">
+		<value>не по приложению</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithBudgetSum_ru">
+		<value>Сумма платежа не сходится с общей суммой по статьям бюджета на</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithBudgetSum_en">
+		<value>Sum of payment does not converge with a total sum under clauses of the budget on</value>
+	</data>
+	<data name="NTF_PlatelschikNotEqualsPokupatel_ru">
+		<value>плательщик в служебке не соответствует покупателю в инвойсе/проформе</value>
+	</data>
+	<data name="NTF_PlatelschikNotEqualsPokupatel_en">
+		<value>payer in the memo does not meet the buyer in the invoice/proforma</value>
+	</data>
+	<data name="NTF_PoluchatelNotEqualsProdavets_ru">
+		<value>получатель в служебке не соответствует продавцу в инвойсе/проформе</value>
+	</data>
+	<data name="NTF_PoluchatelNotEqualsProdavets_en">
+		<value>recipient of the memo does not match the invoice/proforma to the seller</value>
+	</data>
+	<data name="NTF_AddresseeBankNotAccountManager_et">
+		<value>saaja pank ei ole konto haldajaks</value>
+	</data>
+	<data name="NTF_AddresseeNotAccountManager_et">
+		<value>saaja ei ole konto haldajaks</value>
+	</data>
+	<data name="NTF_AttachmentStartOperate_et">
+		<value>lisa hakkab kehtima alates</value>
+	</data>
+	<data name="NTF_BankClientNotChosen_et">
+		<value>PankKlient ei ole valitud, tuleb määrata firma ja pank</value>
+	</data>
+	<data name="NTF_BSGOIsNotMatch_et">
+		<value>pangakonto ei vasta kaubasaatjale</value>
+	</data>
+	<data name="NTF_BSGPIsNotMatch_et">
+		<value>pangakonto ei vasta kaubasaajale</value>
+	</data>
+	<data name="NTF_BSPlatelschikIsNotMatch_et">
+		<value>pangakonto ei vasta maksjale</value>
+	</data>
+	<data name="NTF_BSPostavshikIsNotMatch_et">
+		<value>pangakonto ei vasta tarnijale</value>
+	</data>
+	<data name="NTF_Budget_et">
+		<value>Eelarve artikkel</value>
+	</data>
+	<data name="NTF_CalculationImpossible_et">
+		<value>Arvutus ei ole võimalik. Puudub kurss.</value>
+	</data>
+	<data name="NTF_ChooseAccounts_et">
+		<value>määrake pangakonto</value>
+	</data>
+	<data name="NTF_Completed_et">
+		<value>Lõpetatud</value>
+	</data>
+	<data name="NTF_ContractNotSpecified_et">
+		<value>leping ei ole määratud</value>
+	</data>
+	<data name="NTF_ContractOperateExpires_et">
+		<value>lepingu kehtivustähtaet on möödas</value>
+	</data>
+	<data name="NTF_ContractStartsOperate_et">
+		<value>leping hakkab kehtima</value>
+	</data>
+	<data name="NTF_CreatePaymentAssignment_et">
+		<value>loo maksekorraldus</value>
+	</data>
+	<data name="NTF_Currency_et">
+		<value>valuuta</value>
+	</data>
+	<data name="NTF_DataUploaded_et">
+		<value>Andmed laetud.\nKontrollige täitmise õigsust.</value>
+	</data>
+	<data name="NTF_Date_et">
+		<value>kuupäev</value>
+	</data>
+	<data name="NTF_Description_et">
+		<value>Kirjeldus</value>
+	</data>
+	<data name="NTF_DocHasNoElectronicForm_et">
+		<value>dokumendil puudub elektrooniline vorm</value>
+	</data>
+	<data name="NTF_DocHasNotEForm_et">
+		<value>puuduvad lepingu parameetrid</value>
+	</data>
+	<data name="NTF_DocIsNotAccessible_et">
+		<value>dokument ei ole kättesaadav</value>
+	</data>
+	<data name="NTF_DocIsNotFinished_et">
+		<value>ei ole täidetud</value>
+	</data>
+	<data name="NTF_DocIsNotSigned_et">
+		<value>ei ole allkirjastatud</value>
+	</data>
+	<data name="NTF_DocsNotChosen_et">
+		<value>Dokumendid väljalaadimiseks ei ole valitud</value>
+	</data>
+	<data name="NTF_DocsNotFound_et">
+		<value>sobivad dokumendid ei ole leitud (muutke parameetrid, uuendage nimekiri)</value>
+	</data>
+	<data name="NTF_DocsUnloaded_et">
+		<value>dokumendid on välja laetud</value>
+	</data>
+	<data name="NTF_DocumentAlreadyAtList_et">
+		<value>Dokument on juba nimekirjas</value>
+	</data>
+	<data name="NTF_DocumentRealizationIsNotSpecified_et">
+		<value>realisatsioonidokument ei ole määratud</value>
+	</data>
+	<data name="NTF_DocumentRealizationNoElectronicForm_et">
+		<value>realisatsioonidokumendil puudub elektrooniline vorm</value>
+	</data>
+	<data name="NTF_DogSummNotEqual_et">
+		<value>lepingus määratud summa ei lange kokku summaga teenistuskirjas</value>
+	</data>
+	<data name="NTF_FillPayerField_et">
+		<value>Täitke väli 'Maksja'</value>
+	</data>
+	<data name="NTF_ImpossibleCheckAttechment_et">
+		<value>ei saa kontrollida lisa kehtivustähtaega</value>
+	</data>
+	<data name="NTF_ImpossibleToCheckContract_et">
+		<value>ei saa kontrollida lepingu kehtivustähtaega</value>
+	</data>
+	<data name="NTF_IncludingVAT_et">
+		<value>s.h. KM</value>
+	</data>
+	<data name="NTF_IsNoRussiaResident_et">
+		<value>ei ole Venemaa resident</value>
+	</data>
+	<data name="NTF_IsNotSignedByContractManager_et">
+		<value>lisa ei ole allkirjastatud lepingute administraatori poolt</value>
+	</data>
+	<data name="NTF_NecessaryFillYellowColorFields_et">
+		<value>Tuleb täita kollase värviga eristatud väljad</value>
+	</data>
+	<data name="NTF_NecessarySpecifyAttachment_et">
+		<value>Tuleb määrata lisa, kuna lepingus on märgitud: arvestuste täpsustus lisa järgi</value>
+	</data>
+	<data name="NTF_NecessarySpecifyDocumentBasis_et">
+		<value>Tuleb määrata kas leping või alusdokument</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPassport_et">
+		<value>Saaja ei ole Venemaa resident. Tuleb määrata tehingu pass.</value>
+	</data>
+	<data name="NTF_NecessarySpecifyPayer_et">
+		<value>Tuleb esiteks määrata maksja</value>
+	</data>
+	<data name="NTF_No_et">
+		<value>Ei</value>
+	</data>
+	<data name="NTF_NoAccessToDocumentRealization_et">
+		<value>puudub ligipääs realisatsioonidokumendile</value>
+	</data>
+	<data name="NTF_NoElectronicForm_et">
+		<value>puudub elektrooniline vorm</value>
+	</data>
+	<data name="NTF_NoParametersByAttachment_et">
+		<value>puuduvad lisa parameetrid</value>
+	</data>
+	<data name="NTF_NoRightsForUnloadingDocs_et">
+		<value>puuduvad õigused dokumentide väljaladimiseks antud tee kohta</value>
+	</data>
+	<data name="NTF_NotAvailable_et">
+		<value>ei ole kättesaadav</value>
+	</data>
+	<data name="NTF_NotSignbyKurator_et">
+		<value>Teenistuskiri ei ole lepingu kuraatori poolt allkirjastatud</value>
+	</data>
+	<data name="NTF_NotValid_et">
+		<value>ei kehti</value>
+	</data>
+	<data name="NTF_NotValidAt_et">
+		<value>ei kehti {0} kohta</value>
+	</data>
+	<data name="NTF_Number_et">
+		<value>Number</value>
+	</data>
+	<data name="NTF_OpenDocArchiveDoc_et">
+		<value>ava Dokumentide Arhiivis</value>
+	</data>
+	<data name="NTF_PassportIsNotSpecified_et">
+		<value>Summa memo ületa ekvivalenti 50000 $ kursiga välisvaluutade vastu rubla, sisestage tehing pass!</value>
+	</data>
+	<data name="NTF_PaymentAssignments_et">
+		<value>Maksekorraldused</value>
+	</data>
+	<data name="NTF_PaymentDateIsEarlierDocumentDate_et">
+		<value>maksetähtaeg saabus enne dokumendi loomiskuupäeva</value>
+	</data>
+	<data name="NTF_PaymentExpired_et">
+		<value>makse on hilinenud</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithBudgetSum_et">
+		<value>Makse summa ei lange kokku eelarve artiklite kogusummaga</value>
+	</data>
+	<data name="NTF_PaymentSumNotConvergeWithVATSum_et">
+		<value>makse summa ei lange kokku kogusummaga</value>
+	</data>
+	<data name="NTF_PaymentSumShouldBeMoreZero_et">
+		<value>Tundmatu territoriaalne kood</value>
+	</data>
+  <data name="NTF_PaymentNo_OKATO_OKTMO_et">
+    <value>Unknown territorial code</value>
+  </data>
+  <data name="NTF_PaymentNo_OKTMO_LEN_et">
+    <value>OKTMO pikkus peab olema kas 8 või 11 numbrit</value>
+  </data>
+  
+	<data name="NTF_Person_Bik_et">
+		<value>&lt;BIK ei ole määratud&gt;</value>
+	</data>
+	<data name="NTF_Person_Inn_et">
+		<value>&lt; INN ei ole määratud &gt;</value>
+	</data>
+	<data name="NTF_Person_Kpp_et">
+		<value>&lt;KPP ei ole määratud&gt;</value>
+	</data>
+	<data name="NTF_Person_Ks_et">
+		<value>&lt;korr. konto ei ole määratud&gt;</value>
+	</data>
+	<data name="NTF_Person_Swift_et">
+		<value>&lt;SWIFT ei ole määratud&gt;</value>
+	</data>
+	<data name="NTF_PersonCardIsNotAvailable_et">
+		<value>puuduvad andmed isiku kohta {0}</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressLat_et">
+		<value>puudub aadress lat.</value>
+	</data>
+	<data name="NTF_PersonHasNotAddressRus_et">
+		<value>puudub aadress rus.</value>
+	</data>
+	<data name="NTF_PersonHasNotBik_et">
+		<value>BIK ei ole määratud</value>
+	</data>
+	<data name="NTF_PersonHasNotInn_et">
+		<value>INN ei ole määratud</value>
+	</data>
+	<data name="NTF_PersonHasNotKpp_et">
+		<value>KPP ei ole määratud</value>
+	</data>
+	<data name="NTF_PersonHasNotKs_et">
+		<value>korr. konto ei ole määratud</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameLat_et">
+		<value>puudub isiku ladinatähestikuline nimi</value>
+	</data>
+	<data name="NTF_PersonHasNotShortNameRus_et">
+		<value>puudub isiku venekeelene nimi</value>
+	</data>
+	<data name="NTF_PersonHasNotSwift_et">
+		<value>SWIFT ei ole määratud</value>
+	</data>
+	<data name="NTF_PersonIsNotAvailable_et">
+		<value>isik ei ole kättesaadav</value>
+	</data>
+	<data name="NTF_PersonIsNotChecked_et">
+		<value>ei ole kontrollitud</value>
+	</data>
+	<data name="NTF_PersonIsNotRFResident_et">
+		<value>isik ei ole Vene Föderatsiooni resident</value>
+	</data>
+	<data name="NTF_PersonIsRFResident_et">
+		<value>isik on Vene Föderatsiooni resident</value>
+	</data>
+	<data name="NTF_PlatelschikNotEqualsPokupatel_et">
+		<value>maksja teenistuskirjas ei vasta ostjale invoice'is/proformas</value>
+	</data>
+	<data name="NTF_PolBankIsNotPolRSRasporyaditel_et">
+		<value>saaja pank ei ole konto haldajaks</value>
+	</data>
+	<data name="NTF_PoluchatelNotEqualsProdavets_et">
+		<value>saaja teenistuskirjas ei vasta müüjale invoice'is/proformas</value>
+	</data>
+	<data name="NTF_PresumableVATSumValue_et">
+		<value>KM summa eeldatav väärtus</value>
+	</data>
+	<data name="NTF_PreviousDocumentNotFound_et">
+		<value>Selle maksja eelmine dokument ei ole leitud</value>
+	</data>
+	<data name="NTF_PurposeShouldBeFillediInEnglish_et">
+		<value>Makse otstarve peab olema täidetud inglise keeles</value>
+	</data>
+	<data name="NTF_RSCurrencyIsNotMatchPaymentCurrency_et">
+		<value>konto valuuta ei vasta makse valuutale</value>
+	</data>
+	<data name="NTF_RSCurrencyIsNotMatchSCH_et">
+		<value>konto valuuta ei vasta dokumendi valuutale</value>
+	</data>
+	<data name="NTF_RSHranitelCardIsNotAvailable_et">
+		<value>puuduvad andmed panga kohta {0}</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotAvailable_et">
+		<value>pank ei ole kättesaadav</value>
+	</data>
+	<data name="NTF_RSHranitelIsNotChecked_et">
+		<value>pank ei ole kontrollitud</value>
+	</data>
+	<data name="NTF_RSIsNotAvailable_et">
+		<value>р/с ei ole kättesaadav</value>
+	</data>
+	<data name="NTF_RSPlatelschikIsNotMatch_et">
+		<value>р/с ei vasta maksjale</value>
+	</data>
+	<data name="NTF_RSPokupatelIsNotMatch_et">
+		<value>р/с ei vasta ostjale</value>
+	</data>
+	<data name="NTF_RSPoluchatelIsNotMatch_et">
+		<value>р/с ei vasta saajale</value>
+	</data>
+	<data name="NTF_RSPostavshikIsNotMatch_et">
+		<value>р/с ei vasta tarnijale</value>
+	</data>
+	<data name="NTF_RSProdavetsIsNotMatch_et">
+		<value>р/с ei vasta müüjale</value>
+	</data>
+	<data name="NTF_Ruble_et">
+		<value>rublad</value>
+	</data>
+	<data name="NTF_Signed_et">
+		<value>Allkirjastatud</value>
+	</data>
+	<data name="NTF_SkladPlatelschikIsNotMatch_et">
+		<value>ladu ei vasta maksjale</value>
+	</data>
+	<data name="NTF_SkladPostavshikIsNotMatch_et">
+		<value>ladu ei vasta tarnijale</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchDogovor_et">
+		<value>mitte lepingu järgi</value>
+	</data>
+  <data name="NTF_PersonNotHasBProject_et">
+    <value>isiku valitud ei ole valdusfirma</value>
+  </data>
+	<data name="NTF_SmthIsNotMatchDogovor2_et">
+		<value>ei vasta lepingus määratud</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie_et">
+		<value>miite lisa järgi</value>
+	</data>
+	<data name="NTF_SmthIsNotMatchPrilozhenie2_et">
+		<value>ei vasta lisas määratud</value>
+	</data>
+	<data name="NTF_SpecifyBank_et">
+		<value>Määrake pank</value>
+	</data>
+	<data name="NTF_SpecifyOrg_et">
+		<value>määrake organisatsioon</value>
+	</data>
+	<data name="NTF_SpecifyPositionsOfClausesTheBudget_et">
+		<value>Määrake eelarve artiklite positisoonid</value>
+	</data>
+	<data name="NTF_SpecifyUnloadingPeriod_et">
+		<value>määrake väljalaadimise periood</value>
+	</data>
+	<data name="NTF_Sum_et">
+		<value>Summa</value>
+	</data>
+	<data name="NTF_SumIsNotSpecified_et">
+		<value>Summa ei ole määratud</value>
+	</data>
+	<data name="NTF_SumWithVAT_et">
+		<value>Summa KM-ga</value>
+	</data>
+	<data name="NTF_TypeNDS_et">
+		<value>Määrake KM</value>
+	</data>
+	<data name="NTF_UnloadingPeriodSpecifiedIncorrectly_et">
+		<value>väljalaadimise periood on määratud valesti</value>
+	</data>
+	<data name="NTF_ValidityAtachmentExpires_et">
+		<value>lisa kehtivustähtaeg on lõppemas</value>
+	</data>
+	<data name="NTF_VAT_et">
+		<value>KM</value>
+	</data>
+	<data name="NTF_VATIsNotTaxed_et">
+		<value>KM ei peeta kinni</value>
+	</data>
+	<data name="NTF_VATSum_et">
+		<value>KM summa</value>
+	</data>
+	<data name="NTF_VATZero_et">
+		<value>KM 0 %</value>
+	</data>
+	<data name="NTF_WorkWithRealizationDocCompleted_et">
+		<value>töö realisatsioonidokumendiga ei ole lõpetatud</value>
+	</data>
+	<data name="NTF_Yes_et">
+		<value>Jah</value>
+	</data>
+	<data name="NTF_NotWorkingDay_ru">
+		<value>дата оплаты является нерабочим днем</value>
+	</data>
+	<data name="NTF_NotWorkingDay_en">
+		<value>payment date is not working day</value>
+	</data>
+	<data name="NTF_NotWorkingDay_et">
+		<value>makse kuupäev ei ole pangapäev</value>
+	</data>
+	<data name="NTF_StoreKeeper_en">
+		<value>Keeper</value>
+	</data>
+	<data name="NTF_StoreKeeper_ru">
+		<value>Хранитель</value>
+	</data>
+	<data name="NTF_StoreManager_en">
+		<value>Manager</value>
+	</data>
+	<data name="NTF_StoreManager_ru">
+		<value>Распорядитель</value>
+	</data>
+</root>

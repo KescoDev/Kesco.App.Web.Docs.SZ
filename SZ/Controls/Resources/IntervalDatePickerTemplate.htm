@@ -1,0 +1,50 @@
+<table ID="[CID]" cellpadding="0" cellspacing="0" border="0">
+<tr height="5">
+	<td noWrap style="padding-left: 0px;">[C_PERIODSELECT]</td>
+	<td id="[CID]_dateCell" style="display: [C_DateCell_Display]">
+		<table cellSpacing="0" cellPadding="0" ID="[CID]_Table2">
+		<tr>
+			<td>
+				<input class="NormalButton" onclick="doSrvCmd('Listener', '[LISTENER]', '[CID]_prev');" id="[CID]_datePrev" name="[CID]_datePrev" onmouseover="OnPageNavMouseOver();" onmouseout="OnPageNavMouseOut();" type="image" src="/STYLES/PagePrevActive.gif">
+			</td>
+			<td id="[CID]_DateFromLabel" align="right">[L_FROM]</td>
+			<td id="[CID]_DateFrom">[C_DATEFROM]</td>
+			<td id="[CID]_DateToLabel" align="right">[L_TO]</td>
+			<td id="[CID]_DateTo">[C_DATETO]</td>
+			<td align="left">
+				<input class="NormalButton" onclick="doSrvCmd('Listener', '[LISTENER]', '[CID]_next');" id="[CID]_dateNext" name="[CID]_dateNext" onmouseover="OnPageNavMouseOver();" onmouseout="OnPageNavMouseOut();" type="image" src="/STYLES/PageNextActive.gif">
+			</td>
+		</tr>
+		</table>
+	</td>
+</tr>
+</table>
+
+<script language="javascript">
+
+var NormalButtonStyle = "NormalButton";
+var HoverButtonStyle = "HoverButton";
+var DisabledButton = "DisabledButton";
+
+function OnPageNavMouseOver(){
+	var btn=event.srcElement;
+	if (btn.disabled == false)
+	{
+		btn.className = HoverButtonStyle;
+		btn.style.cursor = 'hand';
+	}
+}
+
+function OnPageNavMouseOut(){
+	var btn=event.srcElement;
+	if (btn.disabled == true)
+	{
+		btn.className = DisabledButton;
+	}
+	else
+	{
+		btn.className = NormalButtonStyle;
+	}
+}
+
+</script>

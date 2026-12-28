@@ -1,0 +1,309 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="sz1_DocumentBasis_ru" xml:space="preserve">
+    <value>Документ-основание&lt;br&gt;(счет, приложение к договору и т.п.)</value>
+  </data>
+  <data name="sz1_EssentialElementsRS_en" xml:space="preserve">
+    <value>r/s</value>
+  </data>
+  <data name="sz1_Notes_en" xml:space="preserve">
+    <value>Description of the document in archive(the description of made operation)</value>
+  </data>
+  <data name="sz1_Sum_en" xml:space="preserve">
+    <value>Sum</value>
+  </data>
+  <data name="sz1_VATDetails_en" xml:space="preserve">
+    <value>Details of the VAT</value>
+  </data>
+  <data name="sz1_PaymentPurpose_en" xml:space="preserve">
+    <value>Purpose of payment</value>
+  </data>
+  <data name="sz1_ThePayer_ru" xml:space="preserve">
+    <value>Плательщик</value>
+  </data>
+  <data name="sz1_PaymentDate_en" xml:space="preserve">
+    <value>Day of payment</value>
+  </data>
+  <data name="sz1_ThePayer_en" xml:space="preserve">
+    <value>The payer</value>
+  </data>
+  <data name="sz1_TheAddresse_ru" xml:space="preserve">
+    <value>Получатель</value>
+  </data>
+  <data name="sz1_BudgetDetails_ru" xml:space="preserve">
+    <value>Позиции по бюджету</value>
+  </data>
+  <data name="sz1_BudgetDetails_en" xml:space="preserve">
+    <value>Positions under the budget</value>
+  </data>
+  <data name="sz1_PaymentDate_ru" xml:space="preserve">
+    <value>Дата оплаты</value>
+  </data>
+  <data name="sz1_EssentialElementsKS_en" xml:space="preserve">
+    <value>k/s</value>
+  </data>
+  <data name="sz1_TheAddresseeTheName_en" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="sz1_EssentialElements_ru" xml:space="preserve">
+    <value>Реквизиты&lt;br&gt;получателя</value>
+  </data>
+  <data name="sz1_EssentialElementsBIK_en" xml:space="preserve">
+    <value>BIK</value>
+  </data>
+  <data name="sz1_EssentialElementsRS_ru" xml:space="preserve">
+    <value>р/с</value>
+  </data>
+  <data name="sz1_PaymentPurpose_ru" xml:space="preserve">
+    <value>Назначение платежа (для П/П)</value>
+  </data>
+  <data name="sz1_EssentialElementsBankName_ru" xml:space="preserve">
+    <value>Наименование банка</value>
+  </data>
+  <data name="sz1_EssentialElementsKS_ru" xml:space="preserve">
+    <value>к/с</value>
+  </data>
+  <data name="sz1_AddresseeINN_ru" xml:space="preserve">
+    <value>ИНН</value>
+  </data>
+  <data name="sz1_Notes_ru" xml:space="preserve">
+    <value>Описание документа в архиве(описание совершаемой операции)</value>
+  </data>
+  <data name="sz1_Contract_en" xml:space="preserve">
+    <value>Contract</value>
+  </data>
+  <data name="sz1_AddresseeINN_en" xml:space="preserve">
+    <value>INN</value>
+  </data>
+  <data name="sz1_Contract_ru" xml:space="preserve">
+    <value>Договор</value>
+  </data>
+  <data name="sz1_EssentialElementsBIK_ru" xml:space="preserve">
+    <value>БИК</value>
+  </data>
+  <data name="sz1_TheAddresseeTheName_ru" xml:space="preserve">
+    <value>Наименование</value>
+  </data>
+  <data name="sz1_CurrencyOfPayment_ru" xml:space="preserve">
+    <value>Валюта платежа</value>
+  </data>
+  <data name="sz1_TheAddresse_en" xml:space="preserve">
+    <value>Addressee</value>
+  </data>
+  <data name="sz1_Passport_en" xml:space="preserve">
+    <value>Passport of the bargain</value>
+  </data>
+  <data name="sz1_EssentialElementsBankName_en" xml:space="preserve">
+    <value>Bank name</value>
+  </data>
+  <data name="sz1_DocumentBasis_en" xml:space="preserve">
+    <value>Document - basis &lt;br&gt; (the account, the appendix to the contract etc.)</value>
+  </data>
+  <data name="sz1_CurrencyOfPayment_en" xml:space="preserve">
+    <value>Currency of payment</value>
+  </data>
+  <data name="sz1_Sum_ru" xml:space="preserve">
+    <value>Сумма</value>
+  </data>
+  <data name="sz1_EssentialElements_en" xml:space="preserve">
+    <value>Essential elements of the addressee</value>
+  </data>
+  <data name="sz1_VATDetails_ru" xml:space="preserve">
+    <value>Детали НДС</value>
+  </data>
+  <data name="sz1_Passport_ru" xml:space="preserve">
+    <value>Паспорт сделки</value>
+  </data>
+  <data name="sz1_VATSum_en" xml:space="preserve">
+    <value>VAT sum</value>
+  </data>
+  <data name="sz1_VATSum_ru" xml:space="preserve">
+    <value>Сумма НДС</value>
+  </data>
+  <data name="sz1_AddresseeINN_et" xml:space="preserve">
+    <value>INN</value>
+  </data>
+  <data name="sz1_BudgetDetails_et" xml:space="preserve">
+    <value>Eelarve positsioonid</value>
+  </data>
+  <data name="sz1_Contract_et" xml:space="preserve">
+    <value>Leping</value>
+  </data>
+  <data name="sz1_CurrencyOfPayment_et" xml:space="preserve">
+    <value>Maksevaluuta:</value>
+  </data>
+  <data name="sz1_DocumentBasis_et" xml:space="preserve">
+    <value>Alusdokument&lt;br&gt;(arve, lepingu lisa v.m.s.)</value>
+  </data>
+  <data name="sz1_EssentialElements_et" xml:space="preserve">
+    <value>Saaja&lt;br&gt;rekvisiidid</value>
+  </data>
+  <data name="sz1_EssentialElementsBankName_et" xml:space="preserve">
+    <value>Panga nimetus</value>
+  </data>
+  <data name="sz1_EssentialElementsBIK_et" xml:space="preserve">
+    <value>BIK</value>
+  </data>
+  <data name="sz1_EssentialElementsKS_et" xml:space="preserve">
+    <value>k/s</value>
+  </data>
+  <data name="sz1_EssentialElementsRS_et" xml:space="preserve">
+    <value>r/s</value>
+  </data>
+  <data name="sz1_Notes_et" xml:space="preserve">
+    <value>Arhiivdokumendi kirjeldus (teostatava operatsiooni kirjeldus)</value>
+  </data>
+  <data name="sz1_Passport_et" xml:space="preserve">
+    <value>Tehingu pass</value>
+  </data>
+  <data name="sz1_PaymentDate_et" xml:space="preserve">
+    <value>Maksekuupäev</value>
+  </data>
+  <data name="sz1_PaymentPurpose_et" xml:space="preserve">
+    <value>Makse otstarve</value>
+  </data>
+  <data name="sz1_Sum_et" xml:space="preserve">
+    <value>Summa</value>
+  </data>
+  <data name="sz1_TheAddresse_et" xml:space="preserve">
+    <value>Saaja</value>
+  </data>
+  <data name="sz1_TheAddresseeTheName_et" xml:space="preserve">
+    <value>Nimetus</value>
+  </data>
+  <data name="sz1_ThePayer_et" xml:space="preserve">
+    <value>Maksja</value>
+  </data>
+  <data name="sz1_VATDetails_et" xml:space="preserve">
+    <value>KM detailid</value>
+  </data>
+  <data name="sz1_VATSum_et" xml:space="preserve">
+    <value>KM summa</value>
+  </data>
+  <data name="sz1_OrderCode_en" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="sz1_OrderCode_et" xml:space="preserve">
+    <value>Rakenduse</value>
+  </data>
+  <data name="sz1_OrderCode_ru" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+</root>

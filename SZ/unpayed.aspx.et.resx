@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 1.3
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">1.3</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1">this is my long string</data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        [base64 mime encoded serialized .NET Framework object]
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        [base64 mime encoded string representing a byte array form of the .NET Framework object]
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used forserialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="$this.TrayLargeIcon" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+		<value>False</value>
+	</data>
+	<data name="$this.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+		<value>Private</value>
+	</data>
+	<data name="$this.TrayAutoArrange" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+		<value>True</value>
+	</data>
+	<data name="PageTitle">
+		<value>Analüüs memorandumite</value>
+	</data>
+	<data name="WorkFor">
+		<value>Töö nimel</value>
+	</data>
+	<data name="Print">
+		<value>Prindi</value>
+	</data>
+	<data name="MemorandumStatus">
+		<value>Memorandum staatus</value>
+	</data>
+	<data name="PaymentDate">
+		<value>Maksekuupäev</value>
+	</data>
+	<data name="MemorandumType">
+		<value>Memorandum tüüp</value>
+	</data>
+	<data name="BusinessProject">
+		<value>Maksja äriprojekt</value>
+	</data>
+	<data name="Preview">
+		<value>Eelvaade</value>
+	</data>
+	<data name="SelectMemorandumStatus">
+		<value>vali staatuse memorandum</value>
+	</data>
+	<data name="MSG_SpecifyMessageRecepients">
+		<value>Palun täpsustage recepients sõnumi!</value>
+	</data>
+	<data name="MSG_SpecifyMessageText">
+		<value>Palun täpsustage sõnumi saata!</value>
+	</data>
+	<data name="MSG_DocumentNotAccessible">
+		<value>Dokument ei ole kättesaadav</value>
+	</data>
+	<data name="MemorandumStatus_NotFinished">
+		<value>ei lõpetanud</value>
+	</data>
+	<data name="MemorandumStatus_Finished">
+		<value>valmis</value>
+	</data>
+	<data name="MemorandumStatus_FinishedNoFinOperations">
+		<value>lõpetanud, ei finantstulu</value>
+	</data>
+	<data name="MemorandumStatus_FinishedNoPaymentDocs">
+		<value>lõppenud, ei maksta docs</value>
+	</data>
+	<data name="SignsUnionCondition_AnyFromList">
+		<value>iga nimekirjast</value>
+	</data>
+	<data name="SignsUnionCondition_AllFromList">
+		<value>kõik firmast nimekirja</value>
+	</data>
+	<data name="MemorandumType_ALL">
+		<value>- Kõik liigid -</value>
+	</data>
+	<data name="SignedBy">
+		<value>allkirjastatud</value>
+	</data>
+	<data name="NotSignedBy">
+		<value>Ei allkirjastanud</value>
+	</data>
+	<data name="Search">
+		<value>Otsing</value>
+	</data>
+	<data name="SearchTitle">
+		<value>Otsi märgukirjade aastal vastavalt määratud seadeid.</value>
+	</data>
+	<data name="To">
+		<value>Kuni</value>
+	</data>
+	<data name="OnSigning">
+		<value>allakirjutamisel</value>
+	</data>
+	<data name="Message">
+		<value>sõnum</value>
+	</data>
+	<data name="SendMessage">
+		<value>Kirjuta sõnum</value>
+	</data>
+	<data name="DeleteFromWork">
+		<value>kõrvaldada töölt</value>
+	</data>
+	<data name="Send">
+		<value>saatma</value>
+	</data>
+	<data name="SendAndRemoveFromWork">
+		<value>Saada ja kõrvaldada töölt</value>
+	</data>
+	<data name="DocViewInteroperabilityError">
+		<value>Viga tekkis koostalitlusvõimelised DocView taotlus</value>
+	</data>
+	<data name="DocViewInteroperabilityError_ErrorWhileAccessChecking">
+		<value>Viga tekkis juurdepääsu kontrollimine dokumendi</value>
+	</data>
+	<data name="DocViewInteroperabilityError_AccessDeniedToDoc">
+		<value>Teil ei ole juurdepääsu dokumendile</value>
+	</data>
+	<data name="DocViewInteroperabilityError_AskEmployeesToGrantAccess">
+		<value>Et pääseda, küsida järgmist töötajat</value>
+	</data>
+	<data name="LoadingTheDetalization">
+		<value>Laadimine detalization ...</value>
+	</data>
+	<data name="ErrorProcessingData">
+		<value>Viga töötleb andmeid</value>
+	</data>
+	<data name="NoMemorandumsSelected">
+		<value>No märgukirjade valitud</value>
+	</data>
+	<data name="NoMemorandumsFound">
+		<value>No märgukirjade leitud</value>
+	</data>
+	<data name="fromDate">
+		<value>alates {0}</value>
+	</data>
+	<data name="toDate">
+		<value>kuni {0}</value>
+	</data>
+	<data name="intervalNotSpecified">
+		<value>ei ole määratud</value>
+	</data>
+	<data name="NotSpecified">
+		<value>- Ei ole määratletud -</value>
+	</data>
+	<data name="CAPTION_Sign">
+		<value>märk</value>
+	</data>
+	<data name="CAPTION_NumberAndData">
+		<value># / Kuupäev</value>
+	</data>
+	<data name="CAPTION_Payee">
+		<value>Saaja</value>
+	</data>
+	<data name="CAPTION_PaymentDate">
+		<value>Maksekuupäev</value>
+	</data>
+	<data name="CAPTION_MemorandumSumma">
+		<value>memorandum summa</value>
+	</data>
+	<data name="CAPTION_Description">
+		<value>kirjeldus</value>
+	</data>
+	<data name="CAPTION_Creator">
+		<value>looja</value>
+	</data>
+  <data name="CAPTION_Signers">
+    <value>Allakirjutanud</value>
+  </data>
+	<data name="CAPTION_Finished">
+		<value>Lõpetas</value>
+	</data>
+	<data name="ERR_SendMessage_DocumentUnavailable">
+		<value>Sa ei saa saata dokumenti # {0} - dokument ei ole kättesaadav.</value>
+	</data>
+	<data name="ERR_SendMessage_OnSend">
+		<value>Tekkis viga, kui saadate sõnumi dokumendi # {0} ({1}) - {2}.</value>
+	</data>
+	<data name="MSG_SendMessage_MessageDelivered">
+		<value>Sõnum saadeti dokumendi # {0} ({1}).</value>
+	</data>
+	<data name="MSG_RemoveLastSign_SignatureRemoved">
+		<value>Sinu signatuur on eemaldatud dokument {0}.</value>
+	</data>
+	<data name="ERR_RemoveLastSign_OnRemove">
+		<value>Kustutamisel tekkis viga allkirja dokumendile {0} - {1}</value>
+	</data>
+	<data name="ERR_EmployeeAlreadyAddedInSignedBys">
+		<value>Töötaja on juba lisatud allakirjutanute nimekiri.</value>
+	</data>
+	<data name="Searching">
+		<value>Otsimine ...</value>
+	</data>
+	<data name="NoData">
+		<value>Puuduvad andmed kindlaksmääratud parameetrite!</value>
+	</data>
+  <data name="OrderCode">
+    <value>Rakenduse kood</value>
+  </data>
+</root>
